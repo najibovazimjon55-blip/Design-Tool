@@ -1,0 +1,749 @@
+window.DT_FEED = {
+ "updated": "2026-12-24T14:48:17.125Z",
+ "status": {
+  "minimal": {
+   "ok": true,
+   "at": "2026-12-24T14:48:17.109Z"
+  },
+  "onepagelove": {
+   "ok": true,
+   "at": "2026-12-24T14:48:15.786Z"
+  },
+  "awwwards": {
+   "ok": true,
+   "at": "2026-12-24T14:48:15.353Z"
+  },
+  "behance": {
+   "ok": false,
+   "at": "2026-12-24T14:20:00.000Z",
+   "error": "в ленте нет работ"
+  },
+  "abduzeedo": {
+   "ok": true,
+   "at": "2026-12-24T14:48:15.321Z"
+  }
+ },
+ "items": [
+  {
+   "id": "l-abduzeedo-exe-architectural-constellation-brand-identity-bontemps",
+   "title": "Exe: Architectural Constellation Brand Identity by BonTemps",
+   "url": "https://abduzeedo.com/exe-architectural-constellation-brand-identity-bontemps/",
+   "source": "abduzeedo",
+   "date": "2026-12-24T14:04:14.000Z"
+  },
+  {
+   "id": "l-onepagelove-aren",
+   "title": "Aren",
+   "url": "https://onepagelove.com/aren",
+   "source": "onepagelove",
+   "date": "2026-12-24T11:20:08.000Z"
+  },
+  {
+   "id": "l-abduzeedo-book-design-tm-studio-crafts-intelligent-beauty-found",
+   "title": "Book Design: TM Studio Crafts Intelligent Beauty for Found",
+   "url": "https://abduzeedo.com/book-design-tm-studio-crafts-intelligent-beauty-found/",
+   "source": "abduzeedo",
+   "date": "2026-12-24T04:03:15.000Z"
+  },
+  {
+   "id": "l-minimal-office-of-otto",
+   "title": "Office of Otto",
+   "url": "https://minimal.gallery/office-of-otto/",
+   "source": "minimal",
+   "date": "2026-12-24T03:58:13.000Z"
+  },
+  {
+   "id": "l-minimal-lenora-rigoni",
+   "title": "Lenora Rigoni",
+   "url": "https://minimal.gallery/lenora-rigoni/",
+   "source": "minimal",
+   "date": "2026-12-24T03:57:23.000Z"
+  },
+  {
+   "id": "l-abduzeedo-brand-identity-superlative-space-bee-sb01-kurppa-hosk",
+   "title": "Brand Identity for Superlative Space Bee SB01 by Kurppa Hosk",
+   "url": "https://abduzeedo.com/brand-identity-superlative-space-bee-sb01-kurppa-hosk/",
+   "source": "abduzeedo",
+   "date": "2026-12-24T02:04:12.000Z"
+  },
+  {
+   "id": "l-awwwards-surya-aditya-2",
+   "title": "Surya Aditya",
+   "url": "https://www.awwwards.com/sites/surya-aditya-2",
+   "source": "awwwards",
+   "date": "2026-12-24T00:00:00.000Z"
+  },
+  {
+   "id": "l-abduzeedo-typography-production-type-revives-1950-serif-vendome-nouvea",
+   "title": "Typography: Production Type Revives 1950 Serif Vendôme Nouveau",
+   "url": "https://abduzeedo.com/typography-production-type-revives-1950-serif-vendome-nouveau/",
+   "source": "abduzeedo",
+   "date": "2026-12-23T22:03:11.000Z"
+  },
+  {
+   "id": "l-behance-the-dreamy-travel",
+   "title": "The dreamy travel",
+   "url": "https://www.behance.net/gallery/260291675/The-dreamy-travel",
+   "source": "behance",
+   "date": "2026-12-23T18:30:05.000Z"
+  },
+  {
+   "id": "l-abduzeedo-herd-wisconsin-brand-identity-turns-dots-cast",
+   "title": "Herd Wisconsin Brand Identity Turns Dots Into a Cast",
+   "url": "https://abduzeedo.com/herd-wisconsin-brand-identity-turns-dots-cast/",
+   "source": "abduzeedo",
+   "date": "2026-12-23T16:06:06.000Z"
+  },
+  {
+   "id": "l-behance-gustave",
+   "title": "Gustave",
+   "url": "https://www.behance.net/gallery/260118041/Gustave",
+   "source": "behance",
+   "date": "2026-12-23T14:30:06.000Z"
+  },
+  {
+   "id": "l-abduzeedo-editorial-new-interactive-type-web-design-locomotive",
+   "title": "Editorial New: Interactive Type Web Design by Locomotive",
+   "url": "https://abduzeedo.com/editorial-new-interactive-type-web-design-locomotive/",
+   "source": "abduzeedo",
+   "date": "2026-12-23T14:04:11.000Z"
+  },
+  {
+   "id": "l-onepagelove-no-limit",
+   "title": "No Limit",
+   "url": "https://onepagelove.com/no-limit",
+   "source": "onepagelove",
+   "date": "2026-12-23T11:18:23.000Z"
+  },
+  {
+   "id": "l-abduzeedo-pov-budapest-kinetic-brand-identity-cmsupply",
+   "title": "POV Budapest: Kinetic Brand Identity by CM.SUPPLY",
+   "url": "https://abduzeedo.com/pov-budapest-kinetic-brand-identity-cmsupply/",
+   "source": "abduzeedo",
+   "date": "2026-12-23T04:02:40.000Z"
+  },
+  {
+   "id": "l-minimal-tom-mussak",
+   "title": "Tom Mussak",
+   "url": "https://minimal.gallery/tom-mussak/",
+   "source": "minimal",
+   "date": "2026-12-23T03:58:37.000Z"
+  },
+  {
+   "id": "l-minimal-filip-zrnzevic",
+   "title": "Filip Zrnzević",
+   "url": "https://minimal.gallery/filip-zrnzevic/",
+   "source": "minimal",
+   "date": "2026-12-23T03:57:08.000Z"
+  },
+  {
+   "id": "l-awwwards-the-aviator",
+   "title": "The Aviator",
+   "url": "https://www.awwwards.com/sites/the-aviator",
+   "source": "awwwards",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "id": "l-abduzeedo-dncos-70th-anniversary-graphic-design-kettles-yard",
+   "title": "DNCO’s 70th Anniversary Graphic Design for Kettle’s Yard",
+   "url": "https://abduzeedo.com/dncos-70th-anniversary-graphic-design-kettles-yard/",
+   "source": "abduzeedo",
+   "date": "2026-12-22T22:03:15.000Z"
+  },
+  {
+   "id": "l-behance-olympics-winter-games-2026",
+   "title": "Olympics Winter Games 2026",
+   "url": "https://www.behance.net/gallery/256375491/Olympics-Winter-Games-2026",
+   "source": "behance",
+   "date": "2026-12-22T19:30:06.000Z"
+  },
+  {
+   "id": "l-abduzeedo-packaging-luso-brand-identity-bulletproof",
+   "title": "Packaging: Luso Brand Identity by Bulletproof",
+   "url": "https://abduzeedo.com/packaging-luso-brand-identity-bulletproof/",
+   "source": "abduzeedo",
+   "date": "2026-12-22T16:07:15.000Z"
+  },
+  {
+   "id": "l-abduzeedo-julie-richoz-minimalist-portfolio-web-design",
+   "title": "Julie Richoz: Minimalist Portfolio Web Design",
+   "url": "https://abduzeedo.com/julie-richoz-minimalist-portfolio-web-design/",
+   "source": "abduzeedo",
+   "date": "2026-12-22T14:44:58.000Z"
+  },
+  {
+   "id": "l-abduzeedo-paper-palette-sustainable-packaging-design-aros-group",
+   "title": "Paper Palette: Sustainable Packaging Design by AROS Group",
+   "url": "https://abduzeedo.com/paper-palette-sustainable-packaging-design-aros-group/",
+   "source": "abduzeedo",
+   "date": "2026-12-22T14:43:11.000Z"
+  },
+  {
+   "id": "l-abduzeedo-book-design-point-reference-studios-sign",
+   "title": "Book Design: Point of Reference Studio’s A Sign Is...",
+   "url": "https://abduzeedo.com/book-design-point-reference-studios-sign/",
+   "source": "abduzeedo",
+   "date": "2026-12-22T14:05:18.000Z"
+  },
+  {
+   "id": "l-onepagelove-da-art-lab-identity",
+   "title": "Dā Art Lab Identity",
+   "url": "https://onepagelove.com/da-art-lab-identity",
+   "source": "onepagelove",
+   "date": "2026-12-22T11:26:18.000Z"
+  },
+  {
+   "id": "l-minimal-cedar-creative",
+   "title": "Cedar Creative",
+   "url": "https://minimal.gallery/cedar-creative/",
+   "source": "minimal",
+   "date": "2026-12-22T03:57:43.000Z"
+  },
+  {
+   "id": "l-awwwards-loopsii",
+   "title": "Loopsii",
+   "url": "https://www.awwwards.com/sites/loopsii",
+   "source": "awwwards",
+   "date": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "id": "l-abduzeedo-typography-foundry-types-releases-foundry-aeterna",
+   "title": "Typography: The Foundry Types Releases Foundry Æterna",
+   "url": "https://abduzeedo.com/typography-foundry-types-releases-foundry-aeterna/",
+   "source": "abduzeedo",
+   "date": "2026-12-21T19:03:16.000Z"
+  },
+  {
+   "id": "l-abduzeedo-dentally-brand-identity-turns-practice-data-flow",
+   "title": "Dentally Brand Identity Turns Practice Data Into Flow",
+   "url": "https://abduzeedo.com/dentally-brand-identity-turns-practice-data-flow/",
+   "source": "abduzeedo",
+   "date": "2026-12-21T16:06:59.000Z"
+  },
+  {
+   "id": "l-abduzeedo-north-sea-jazz-50-kinetic-brand-identity-studio-dumbar",
+   "title": "North Sea Jazz 50: Kinetic Brand Identity by Studio Dumbar",
+   "url": "https://abduzeedo.com/north-sea-jazz-50-kinetic-brand-identity-studio-dumbar/",
+   "source": "abduzeedo",
+   "date": "2026-12-21T14:02:26.000Z"
+  },
+  {
+   "id": "l-onepagelove-ryodgie-barnatia",
+   "title": "Ryodgie Barnatia",
+   "url": "https://onepagelove.com/ryodgie-barnatia",
+   "source": "onepagelove",
+   "date": "2026-12-21T14:01:35.000Z"
+  },
+  {
+   "id": "l-minimal-audienceful",
+   "title": "Audienceful",
+   "url": "https://minimal.gallery/audienceful/",
+   "source": "minimal",
+   "date": "2026-12-21T03:58:34.000Z"
+  },
+  {
+   "id": "l-minimal-mario-alcala",
+   "title": "Mario Alcalá",
+   "url": "https://minimal.gallery/mario-alcala/",
+   "source": "minimal",
+   "date": "2026-12-21T03:57:42.000Z"
+  },
+  {
+   "id": "l-awwwards-autopilot",
+   "title": "Autopilot",
+   "url": "https://www.awwwards.com/sites/autopilot",
+   "source": "awwwards",
+   "date": "2026-12-21T00:00:00.000Z"
+  },
+  {
+   "id": "l-abduzeedo-how-koto-reimagined-aws-brand-identity",
+   "title": "How Koto Reimagined the AWS Brand Identity",
+   "url": "https://abduzeedo.com/how-koto-reimagined-aws-brand-identity/",
+   "source": "abduzeedo",
+   "date": "2026-12-20T16:06:24.000Z"
+  },
+  {
+   "id": "l-abduzeedo-best-week-pentagram-klim-type-foundry-and-area-17",
+   "title": "Best of the Week: Pentagram, Klim Type Foundry, and AREA 17",
+   "url": "https://abduzeedo.com/best-week-pentagram-klim-type-foundry-and-area-17/",
+   "source": "abduzeedo",
+   "date": "2026-12-20T14:04:04.000Z"
+  },
+  {
+   "id": "l-onepagelove-allo",
+   "title": "Allo",
+   "url": "https://onepagelove.com/allo",
+   "source": "onepagelove",
+   "date": "2026-12-20T11:25:03.000Z"
+  },
+  {
+   "id": "l-abduzeedo-typography-shuffle-variable-local-type-co",
+   "title": "Typography: Shuffle Variable by Local Type Co.",
+   "url": "https://abduzeedo.com/typography-shuffle-variable-local-type-co/",
+   "source": "abduzeedo",
+   "date": "2026-12-20T05:45:49.000Z"
+  },
+  {
+   "id": "l-abduzeedo-field-unit-disciplined-minimalist-web-design",
+   "title": "Field Unit: Disciplined Minimalist Web Design",
+   "url": "https://abduzeedo.com/field-unit-disciplined-minimalist-web-design/",
+   "source": "abduzeedo",
+   "date": "2026-12-20T04:01:41.000Z"
+  },
+  {
+   "id": "l-minimal-mathi",
+   "title": "mathi Inc.",
+   "url": "https://minimal.gallery/mathi/",
+   "source": "minimal",
+   "date": "2026-12-20T03:57:05.000Z"
+  },
+  {
+   "id": "l-awwwards-baseline-studio",
+   "title": "Baseline Studio",
+   "url": "https://www.awwwards.com/sites/baseline-studio",
+   "source": "awwwards",
+   "date": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "id": "l-abduzeedo-book-design-gold-foil-craft-absolutely-real",
+   "title": "Book Design: Gold-Foil Craft for This Is Absolutely Real",
+   "url": "https://abduzeedo.com/book-design-gold-foil-craft-absolutely-real/",
+   "source": "abduzeedo",
+   "date": "2026-12-19T22:01:22.000Z"
+  },
+  {
+   "id": "l-abduzeedo-byron-20-brand-identity-interstate-creative-partners",
+   "title": "Byron 2.0 Brand Identity by Interstate Creative Partners",
+   "url": "https://abduzeedo.com/byron-20-brand-identity-interstate-creative-partners/",
+   "source": "abduzeedo",
+   "date": "2026-12-19T21:17:40.000Z"
+  },
+  {
+   "id": "l-abduzeedo-design-harder-book-design-no-ideas-erik-carter",
+   "title": "Design Harder Book Design by No Ideas for Erik Carter",
+   "url": "https://abduzeedo.com/design-harder-book-design-no-ideas-erik-carter/",
+   "source": "abduzeedo",
+   "date": "2026-12-19T21:17:31.000Z"
+  },
+  {
+   "id": "l-abduzeedo-interactive-design-ibm-quantum-client-stories-fieldio",
+   "title": "Interactive Design for IBM Quantum Client Stories by FIELD.IO",
+   "url": "https://abduzeedo.com/interactive-design-ibm-quantum-client-stories-fieldio/",
+   "source": "abduzeedo",
+   "date": "2026-12-19T21:17:22.000Z"
+  },
+  {
+   "id": "l-abduzeedo-stpi-print-inspired-brand-identity-practice-theory",
+   "title": "STPI: Print-Inspired Brand Identity by Practice Theory",
+   "url": "https://abduzeedo.com/stpi-print-inspired-brand-identity-practice-theory/",
+   "source": "abduzeedo",
+   "date": "2026-12-19T19:01:32.000Z"
+  },
+  {
+   "id": "l-abduzeedo-branding-blanes-urigoitia-identity-buenaventura",
+   "title": "Branding: Blanes Urigoitia Identity by Buenaventura",
+   "url": "https://abduzeedo.com/branding-blanes-urigoitia-identity-buenaventura/",
+   "source": "abduzeedo",
+   "date": "2026-12-19T16:07:40.000Z"
+  },
+  {
+   "id": "l-abduzeedo-typography-arillatype-forges-magmae-industrial-typeface",
+   "title": "Typography: Arillatype Forges Magmæ Industrial Typeface",
+   "url": "https://abduzeedo.com/typography-arillatype-forges-magmae-industrial-typeface/",
+   "source": "abduzeedo",
+   "date": "2026-12-19T14:03:09.000Z"
+  },
+  {
+   "id": "l-onepagelove-texthyper",
+   "title": "Texthyper",
+   "url": "https://onepagelove.com/texthyper",
+   "source": "onepagelove",
+   "date": "2026-12-19T11:55:27.000Z"
+  },
+  {
+   "id": "l-abduzeedo-march-foods-branding",
+   "title": "March Foods Branding Takes Its Cue from the Line",
+   "url": "https://abduzeedo.com/march-foods-branding/",
+   "source": "abduzeedo",
+   "date": "2026-12-19T06:52:36.000Z"
+  },
+  {
+   "id": "l-abduzeedo-death-valley-nails-packaging-design-studio-bookmark",
+   "title": "Death Valley Nails Packaging Design by Studio Bookmark",
+   "url": "https://abduzeedo.com/death-valley-nails-packaging-design-studio-bookmark/",
+   "source": "abduzeedo",
+   "date": "2026-12-19T04:55:50.000Z"
+  },
+  {
+   "id": "l-abduzeedo-spellbook-contract-ai-brand-identity-area-17",
+   "title": "Spellbook: Contract AI Brand Identity by AREA 17",
+   "url": "https://abduzeedo.com/spellbook-contract-ai-brand-identity-area-17/",
+   "source": "abduzeedo",
+   "date": "2026-12-19T04:03:10.000Z"
+  },
+  {
+   "id": "l-minimal-vaadigm",
+   "title": "Vaadigm",
+   "url": "https://minimal.gallery/vaadigm/",
+   "source": "minimal",
+   "date": "2026-12-19T03:58:56.000Z"
+  },
+  {
+   "id": "l-minimal-discography",
+   "title": "Discography",
+   "url": "https://minimal.gallery/discography/",
+   "source": "minimal",
+   "date": "2026-12-19T03:57:39.000Z"
+  },
+  {
+   "id": "l-awwwards-dwell-a-new-way-home",
+   "title": "Dwell | A new way home",
+   "url": "https://www.awwwards.com/sites/dwell-a-new-way-home",
+   "source": "awwwards",
+   "date": "2026-12-19T00:00:00.000Z"
+  },
+  {
+   "id": "l-abduzeedo-industrial-design-polygon-concrete-rollerball-pen",
+   "title": "Industrial Design: The Polygon Concrete Rollerball Pen",
+   "url": "https://abduzeedo.com/industrial-design-polygon-concrete-rollerball-pen/",
+   "source": "abduzeedo",
+   "date": "2026-12-18T22:01:12.000Z"
+  },
+  {
+   "id": "l-abduzeedo-topographic-motion-design-behind-spotify-wrapped-2026",
+   "title": "Topographic Motion Design Behind Spotify Wrapped 2026",
+   "url": "https://abduzeedo.com/topographic-motion-design-behind-spotify-wrapped-2026/",
+   "source": "abduzeedo",
+   "date": "2026-12-18T20:55:57.000Z"
+  },
+  {
+   "id": "l-abduzeedo-thredy-brand-identity-puts-flossing-culture",
+   "title": "Thredy Brand Identity Puts Flossing Into Culture",
+   "url": "https://abduzeedo.com/thredy-brand-identity-puts-flossing-culture/",
+   "source": "abduzeedo",
+   "date": "2026-12-18T16:05:50.000Z"
+  },
+  {
+   "id": "l-abduzeedo-editorial-design-35-years-big-issue-magazine-covers",
+   "title": "Editorial Design: 35 Years of The Big Issue Magazine Covers",
+   "url": "https://abduzeedo.com/editorial-design-35-years-big-issue-magazine-covers/",
+   "source": "abduzeedo",
+   "date": "2026-12-18T15:05:47.000Z"
+  },
+  {
+   "id": "l-onepagelove-lio-studio",
+   "title": "Lio Studio",
+   "url": "https://onepagelove.com/lio-studio",
+   "source": "onepagelove",
+   "date": "2026-12-18T11:54:09.000Z"
+  },
+  {
+   "id": "l-abduzeedo-inside-firmalt-agencys-brand-identity-starhaus",
+   "title": "Inside Firmalt Agency’s Brand Identity for Starhaus",
+   "url": "https://abduzeedo.com/inside-firmalt-agencys-brand-identity-starhaus/",
+   "source": "abduzeedo",
+   "date": "2026-12-18T06:24:49.000Z"
+  },
+  {
+   "id": "l-abduzeedo-graphic-design-jkr-reimagines-new-york-philharmonic",
+   "title": "Graphic Design: JKR Reimagines New York Philharmonic",
+   "url": "https://abduzeedo.com/graphic-design-jkr-reimagines-new-york-philharmonic/",
+   "source": "abduzeedo",
+   "date": "2026-12-18T04:01:34.000Z"
+  },
+  {
+   "id": "l-awwwards-booleansequence",
+   "title": "booleanSequence",
+   "url": "https://www.awwwards.com/sites/booleansequence",
+   "source": "awwwards",
+   "date": "2026-12-18T00:00:00.000Z"
+  },
+  {
+   "id": "l-abduzeedo-candela-office-architectural-studio-web-design",
+   "title": "Candela Office: Architectural Studio Web Design",
+   "url": "https://abduzeedo.com/candela-office-architectural-studio-web-design/",
+   "source": "abduzeedo",
+   "date": "2026-12-17T22:01:40.000Z"
+  },
+  {
+   "id": "l-abduzeedo-duo-kitchen-playful-packaging-design-aupe-design",
+   "title": "Duo Kitchen: Playful Packaging Design by Aupe Design",
+   "url": "https://abduzeedo.com/duo-kitchen-playful-packaging-design-aupe-design/",
+   "source": "abduzeedo",
+   "date": "2026-12-17T19:01:21.000Z"
+  },
+  {
+   "id": "l-abduzeedo-grilli-type-unveils-sesame-sans-typeface",
+   "title": "Grilli Type Unveils the Sesame Sans Typeface",
+   "url": "https://abduzeedo.com/grilli-type-unveils-sesame-sans-typeface/",
+   "source": "abduzeedo",
+   "date": "2026-12-17T16:05:04.000Z"
+  },
+  {
+   "id": "l-abduzeedo-inside-kontrapunkts-brand-identity-juno-bakery",
+   "title": "Inside Kontrapunkt’s Brand Identity for Juno the Bakery",
+   "url": "https://abduzeedo.com/inside-kontrapunkts-brand-identity-juno-bakery/",
+   "source": "abduzeedo",
+   "date": "2026-12-17T15:12:46.000Z"
+  },
+  {
+   "id": "l-abduzeedo-world-architecture-day-brand-identity-mark-brooks",
+   "title": "World Architecture Day: Brand Identity by Mark Brooks",
+   "url": "https://abduzeedo.com/world-architecture-day-brand-identity-mark-brooks/",
+   "source": "abduzeedo",
+   "date": "2026-12-17T14:50:29.000Z"
+  },
+  {
+   "id": "l-onepagelove-ofici",
+   "title": "Ofici",
+   "url": "https://onepagelove.com/ofici",
+   "source": "onepagelove",
+   "date": "2026-12-17T11:18:40.000Z"
+  },
+  {
+   "id": "l-awwwards-quynh-folio",
+   "title": "Quynh Folio",
+   "url": "https://www.awwwards.com/sites/quynh-folio",
+   "source": "awwwards",
+   "date": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "id": "l-abduzeedo-wikitv-web-design-alberto-taiuti-tom-krcha",
+   "title": "WikiTV: Web Design by Alberto Taiuti & Tom Krcha",
+   "url": "https://abduzeedo.com/wikitv-web-design-alberto-taiuti-tom-krcha/",
+   "source": "abduzeedo",
+   "date": "2026-12-16T23:00:35.000Z"
+  },
+  {
+   "id": "l-abduzeedo-typography-christoph-koeberlins-expressive-pangea-mono",
+   "title": "Typography: Christoph Koeberlin's Expressive Pangea Mono",
+   "url": "https://abduzeedo.com/typography-christoph-koeberlins-expressive-pangea-mono/",
+   "source": "abduzeedo",
+   "date": "2026-12-16T22:01:20.000Z"
+  },
+  {
+   "id": "l-abduzeedo-sanity-bleed-visual-brand-identity-content-os",
+   "title": "Sanity by Bleed: Visual Brand Identity for a Content OS",
+   "url": "https://abduzeedo.com/sanity-bleed-visual-brand-identity-content-os/",
+   "source": "abduzeedo",
+   "date": "2026-12-16T19:01:20.000Z"
+  },
+  {
+   "id": "l-abduzeedo-space-doctors-brand-identity-tunes-culture",
+   "title": "Space Doctors Brand Identity Tunes Into Culture",
+   "url": "https://abduzeedo.com/space-doctors-brand-identity-tunes-culture/",
+   "source": "abduzeedo",
+   "date": "2026-12-16T16:10:17.000Z"
+  },
+  {
+   "id": "l-abduzeedo-enroute-tinloof-minimalist-e-commerce-web-design",
+   "title": "Enroute by Tinloof — Minimalist E-Commerce Web Design",
+   "url": "https://abduzeedo.com/enroute-tinloof-minimalist-e-commerce-web-design/",
+   "source": "abduzeedo",
+   "date": "2026-12-16T14:01:55.000Z"
+  },
+  {
+   "id": "l-onepagelove-edge-drop",
+   "title": "Edge Drop",
+   "url": "https://onepagelove.com/edge-drop",
+   "source": "onepagelove",
+   "date": "2026-12-16T11:24:32.000Z"
+  },
+  {
+   "id": "l-abduzeedo-festival-dete-de-quebec-brand-identity-baillat-studio",
+   "title": "Festival d'été de Québec: Brand Identity by Baillat Studio",
+   "url": "https://abduzeedo.com/festival-dete-de-quebec-brand-identity-baillat-studio/",
+   "source": "abduzeedo",
+   "date": "2026-12-16T04:02:58.000Z"
+  },
+  {
+   "id": "l-awwwards-no-mercy-michel",
+   "title": "No Mercy Michel",
+   "url": "https://www.awwwards.com/sites/no-mercy-michel",
+   "source": "awwwards",
+   "date": "2026-12-16T00:00:00.000Z"
+  },
+  {
+   "id": "l-abduzeedo-outsidein-12-part-grid-graphic-design-studio-loutsis",
+   "title": "OUTSIDE/IN: 12-Part Grid Graphic Design by Studio Loutsis",
+   "url": "https://abduzeedo.com/outsidein-12-part-grid-graphic-design-studio-loutsis/",
+   "source": "abduzeedo",
+   "date": "2026-12-15T22:02:35.000Z"
+  },
+  {
+   "id": "l-abduzeedo-unno-mucho-precision-brand-identity-mountain-biking",
+   "title": "UNNO by Mucho: Precision Brand Identity for Mountain Biking",
+   "url": "https://abduzeedo.com/unno-mucho-precision-brand-identity-mountain-biking/",
+   "source": "abduzeedo",
+   "date": "2026-12-15T19:01:41.000Z"
+  },
+  {
+   "id": "l-abduzeedo-branding-social-hub-brand-identity-manual",
+   "title": "Branding: The Social Hub Brand Identity by Manual",
+   "url": "https://abduzeedo.com/branding-social-hub-brand-identity-manual/",
+   "source": "abduzeedo",
+   "date": "2026-12-15T16:08:28.000Z"
+  },
+  {
+   "id": "l-abduzeedo-book-design-inside-no-ideas-publishing-imprint-book-ideas",
+   "title": "Book Design: Inside No Ideas' Publishing Imprint Book Ideas",
+   "url": "https://abduzeedo.com/book-design-inside-no-ideas-publishing-imprint-book-ideas/",
+   "source": "abduzeedo",
+   "date": "2026-12-15T14:01:17.000Z"
+  },
+  {
+   "id": "l-onepagelove-aveen",
+   "title": "Aveen",
+   "url": "https://onepagelove.com/aveen",
+   "source": "onepagelove",
+   "date": "2026-12-15T13:40:30.000Z"
+  },
+  {
+   "id": "l-awwwards-the-content-architecture",
+   "title": "The Content Architecture",
+   "url": "https://www.awwwards.com/sites/the-content-architecture",
+   "source": "awwwards",
+   "date": "2026-12-15T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-yogi-suria-one-thread",
+   "title": "Yogi Suria — One Thread",
+   "url": "https://www.awwwards.com/sites/yogi-suria-one-thread",
+   "source": "awwwards",
+   "date": "2026-12-14T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-fine-acts",
+   "title": "Fine Acts",
+   "url": "https://www.awwwards.com/sites/fine-acts",
+   "source": "awwwards",
+   "date": "2026-12-13T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-ethiack",
+   "title": "Ethiack",
+   "url": "https://www.awwwards.com/sites/ethiack",
+   "source": "awwwards",
+   "date": "2026-12-12T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-yehor-herasymenko-26",
+   "title": "Yehor Herasymenko '26",
+   "url": "https://www.awwwards.com/sites/yehor-herasymenko-26",
+   "source": "awwwards",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-monument",
+   "title": "Monument",
+   "url": "https://www.awwwards.com/sites/monument",
+   "source": "awwwards",
+   "date": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-griflan-labs",
+   "title": "Griflan Labs",
+   "url": "https://www.awwwards.com/sites/griflan-labs",
+   "source": "awwwards",
+   "date": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-continuance",
+   "title": "Continuance",
+   "url": "https://www.awwwards.com/sites/continuance",
+   "source": "awwwards",
+   "date": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-premotio",
+   "title": "premotio",
+   "url": "https://www.awwwards.com/sites/premotio",
+   "source": "awwwards",
+   "date": "2026-12-07T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-monet-100",
+   "title": "Monet 100",
+   "url": "https://www.awwwards.com/sites/monet-100",
+   "source": "awwwards",
+   "date": "2026-12-06T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-pda-architecture",
+   "title": "PDA Architecture",
+   "url": "https://www.awwwards.com/sites/pda-architecture",
+   "source": "awwwards",
+   "date": "2026-12-05T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-garcy-studio",
+   "title": "Garcy Studio",
+   "url": "https://www.awwwards.com/sites/garcy-studio",
+   "source": "awwwards",
+   "date": "2026-12-04T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-kiss-branding",
+   "title": "Kiss Branding",
+   "url": "https://www.awwwards.com/sites/kiss-branding",
+   "source": "awwwards",
+   "date": "2026-12-03T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-casa-momo",
+   "title": "Casa Momo",
+   "url": "https://www.awwwards.com/sites/casa-momo",
+   "source": "awwwards",
+   "date": "2026-12-02T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-daddy-yankee",
+   "title": "Daddy Yankee",
+   "url": "https://www.awwwards.com/sites/daddy-yankee",
+   "source": "awwwards",
+   "date": "2026-12-01T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-chande-bootcamp-2026",
+   "title": "Chande Bootcamp 2026",
+   "url": "https://www.awwwards.com/sites/chande-bootcamp-2026",
+   "source": "awwwards",
+   "date": "2026-11-30T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-arcs-portfolio",
+   "title": "Arc's Portfolio",
+   "url": "https://www.awwwards.com/sites/arcs-portfolio",
+   "source": "awwwards",
+   "date": "2026-11-29T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-where-opportunity-takes-root",
+   "title": "Where Opportunity Takes Root",
+   "url": "https://www.awwwards.com/sites/where-opportunity-takes-root",
+   "source": "awwwards",
+   "date": "2026-11-28T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-pragen-hatlen",
+   "title": "Prägen Hätlen",
+   "url": "https://www.awwwards.com/sites/pragen-hatlen",
+   "source": "awwwards",
+   "date": "2026-11-27T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-huxley-saga",
+   "title": "Huxley Saga",
+   "url": "https://www.awwwards.com/sites/huxley-saga",
+   "source": "awwwards",
+   "date": "2026-11-26T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-polpharma-biologics",
+   "title": "Polpharma Biologics",
+   "url": "https://www.awwwards.com/sites/polpharma-biologics",
+   "source": "awwwards",
+   "date": "2026-11-25T00:00:00.000Z"
+  }
+ ]
+};
