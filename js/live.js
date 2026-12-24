@@ -15,7 +15,7 @@
     find: id => feed().items.find(i => i.id === id) || store.state.later.find(i => i.id === id),
     ago(d) { const m = Math.max(0, Math.round((Date.now() - new Date(d)) / 6e4)), p = DT.plural; if (m < 1) return 'только что'; if (m < 60) return `${m} ${p(m, 'минуту', 'минуты', 'минут')} назад`; const h = Math.round(m / 60); if (h < 24) return `${h} ${p(h, 'час', 'часа', 'часов')} назад`; const n = Math.round(h / 24); return `${n} ${p(n, 'день', 'дня', 'дней')} назад`; }
   };
-  /* открытая вкладка сама подхватывает новинки раз в 10 минут */
+  /* открытая вкладка берёт свежие новинки сразу и потом раз в 10 минут */
   const src = document.querySelector('script[src^="data/feed.js"]');
-  live.watch = done => src && setInterval(() => { const was = feed().updated, s = document.createElement('script'); s.src = 'data/feed.js?' + Date.now(); s.onload = () => { s.remove(); if (feed().updated !== was) done(); }; s.onerror = () => s.remove(); document.head.append(s); }, 6e5);
+  live.watch = done => { if (!src) return; const check = () => { const was = feed().updated, s = document.createElement('script'); s.src = 'data/feed.js?' + Date.now(); s.onload = () => { s.remove(); if (feed().updated !== was) done(); }; s.onerror = () => s.remove(); document.head.append(s); }; check(); setInterval(check, 6e5); };
 })();
