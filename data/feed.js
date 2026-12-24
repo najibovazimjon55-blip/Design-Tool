@@ -1,26 +1,26 @@
 window.DT_FEED = {
- "updated": "2026-12-24T14:48:17.125Z",
+ "updated": "2026-12-24T14:50:13.810Z",
  "status": {
   "minimal": {
    "ok": true,
-   "at": "2026-12-24T14:48:17.109Z"
+   "at": "2026-12-24T14:50:13.792Z"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-24T14:48:15.786Z"
+   "at": "2026-12-24T14:50:12.327Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-24T14:48:15.353Z"
+   "at": "2026-12-24T14:50:12.081Z"
   },
   "behance": {
-   "ok": false,
-   "at": "2026-12-24T14:20:00.000Z",
-   "error": "в ленте нет работ"
+   "ok": true,
+   "at": "2026-12-24T14:50:12.159Z"
   },
   "abduzeedo": {
-   "ok": true,
-   "at": "2026-12-24T14:48:15.321Z"
+   "ok": false,
+   "at": "2026-12-24T14:48:15.321Z",
+   "error": "в ленте нет работ"
   }
  },
  "items": [
@@ -186,11 +186,25 @@ window.DT_FEED = {
    "date": "2026-12-22T14:05:18.000Z"
   },
   {
+   "id": "l-behance-artus-hotel-atelier-galerie-caf",
+   "title": "Artus Hotel Atelier Galerie Café",
+   "url": "https://www.behance.net/gallery/260117441/Artus-Hotel-Atelier-Galerie-Caf",
+   "source": "behance",
+   "date": "2026-12-22T12:00:06.000Z"
+  },
+  {
    "id": "l-onepagelove-da-art-lab-identity",
    "title": "Dā Art Lab Identity",
    "url": "https://onepagelove.com/da-art-lab-identity",
    "source": "onepagelove",
    "date": "2026-12-22T11:26:18.000Z"
+  },
+  {
+   "id": "l-behance--30-",
+   "title": "?? ????? 30?? ??? ???",
+   "url": "https://www.behance.net/gallery/259976189/-30-",
+   "source": "behance",
+   "date": "2026-12-22T07:31:30.000Z"
   },
   {
    "id": "l-minimal-cedar-creative",
@@ -200,11 +214,32 @@ window.DT_FEED = {
    "date": "2026-12-22T03:57:43.000Z"
   },
   {
+   "id": "l-behance-the-winter-in-north",
+   "title": "The Winter in North",
+   "url": "https://www.behance.net/gallery/260123405/The-Winter-in-North",
+   "source": "behance",
+   "date": "2026-12-22T03:30:06.000Z"
+  },
+  {
    "id": "l-awwwards-loopsii",
    "title": "Loopsii",
    "url": "https://www.awwwards.com/sites/loopsii",
    "source": "awwwards",
    "date": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "id": "l-behance-door4-illustrations-for-the-fantastic-man-annual-gala",
+   "title": "Door?4 illustrations for the Fantastic Man annual gala",
+   "url": "https://www.behance.net/gallery/260053321/Door4-illustrations-for-the-Fantastic-Man-annual-gala",
+   "source": "behance",
+   "date": "2026-12-21T23:30:09.000Z"
+  },
+  {
+   "id": "l-behance-joyful-objects-yes",
+   "title": "Joyful Objects, Yes!",
+   "url": "https://www.behance.net/gallery/260132183/Joyful-Objects-Yes",
+   "source": "behance",
+   "date": "2026-12-21T19:30:05.000Z"
   },
   {
    "id": "l-abduzeedo-typography-foundry-types-releases-foundry-aeterna",
@@ -219,6 +254,13 @@ window.DT_FEED = {
    "url": "https://abduzeedo.com/dentally-brand-identity-turns-practice-data-flow/",
    "source": "abduzeedo",
    "date": "2026-12-21T16:06:59.000Z"
+  },
+  {
+   "id": "l-behance-posterlife-2026v7",
+   "title": "PosterLife 2026 v7",
+   "url": "https://www.behance.net/gallery/260121465/PosterLife-2026v7",
+   "source": "behance",
+   "date": "2026-12-21T15:30:05.000Z"
   },
   {
    "id": "l-abduzeedo-north-sea-jazz-50-kinetic-brand-identity-studio-dumbar",
@@ -277,6 +319,13 @@ window.DT_FEED = {
    "date": "2026-12-20T11:25:03.000Z"
   },
   {
+   "id": "l-behance-",
+   "title": "?????????",
+   "url": "https://www.behance.net/gallery/260031093/_",
+   "source": "behance",
+   "date": "2026-12-20T06:30:06.000Z"
+  },
+  {
    "id": "l-abduzeedo-typography-shuffle-variable-local-type-co",
    "title": "Typography: Shuffle Variable by Local Type Co.",
    "url": "https://abduzeedo.com/typography-shuffle-variable-local-type-co/",
@@ -298,11 +347,25 @@ window.DT_FEED = {
    "date": "2026-12-20T03:57:05.000Z"
   },
   {
+   "id": "l-behance-the-spring-anthology",
+   "title": "The Spring Anthology",
+   "url": "https://www.behance.net/gallery/259937135/The-Spring-Anthology",
+   "source": "behance",
+   "date": "2026-12-20T02:30:04.000Z"
+  },
+  {
    "id": "l-awwwards-baseline-studio",
    "title": "Baseline Studio",
    "url": "https://www.awwwards.com/sites/baseline-studio",
    "source": "awwwards",
    "date": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "id": "l-behance-the-modern-nomads-for-sicky-magazine",
+   "title": "THE MODERN NOMADS for Sicky Magazine",
+   "url": "https://www.behance.net/gallery/260195143/THE-MODERN-NOMADS-for-Sicky-Magazine",
+   "source": "behance",
+   "date": "2026-12-19T22:30:05.000Z"
   },
   {
    "id": "l-abduzeedo-book-design-gold-foil-craft-absolutely-real",
@@ -340,6 +403,13 @@ window.DT_FEED = {
    "date": "2026-12-19T19:01:32.000Z"
   },
   {
+   "id": "l-behance-butterfree-digital-illustration",
+   "title": "Butterfree, Digital illustration",
+   "url": "https://www.behance.net/gallery/260159335/Butterfree-Digital-illustration",
+   "source": "behance",
+   "date": "2026-12-19T17:30:07.000Z"
+  },
+  {
    "id": "l-abduzeedo-branding-blanes-urigoitia-identity-buenaventura",
    "title": "Branding: Blanes Urigoitia Identity by Buenaventura",
    "url": "https://abduzeedo.com/branding-blanes-urigoitia-identity-buenaventura/",
@@ -354,6 +424,13 @@ window.DT_FEED = {
    "date": "2026-12-19T14:03:09.000Z"
   },
   {
+   "id": "l-behance-jml",
+   "title": "JML",
+   "url": "https://www.behance.net/gallery/260150903/JML",
+   "source": "behance",
+   "date": "2026-12-19T13:30:05.000Z"
+  },
+  {
    "id": "l-onepagelove-texthyper",
    "title": "Texthyper",
    "url": "https://onepagelove.com/texthyper",
@@ -361,11 +438,25 @@ window.DT_FEED = {
    "date": "2026-12-19T11:55:27.000Z"
   },
   {
+   "id": "l-behance-day-tripper-2",
+   "title": "Day Tripper 2",
+   "url": "https://www.behance.net/gallery/259987795/Day-Tripper-2",
+   "source": "behance",
+   "date": "2026-12-19T09:30:05.000Z"
+  },
+  {
    "id": "l-abduzeedo-march-foods-branding",
    "title": "March Foods Branding Takes Its Cue from the Line",
    "url": "https://abduzeedo.com/march-foods-branding/",
    "source": "abduzeedo",
    "date": "2026-12-19T06:52:36.000Z"
+  },
+  {
+   "id": "l-behance-gmund-brand-strategy-identity-design",
+   "title": "Gmund Brand Strategy & Identity Design",
+   "url": "https://www.behance.net/gallery/259326159/Gmund-Brand-Strategy-Identity-Design",
+   "source": "behance",
+   "date": "2026-12-19T05:30:06.000Z"
   },
   {
    "id": "l-abduzeedo-death-valley-nails-packaging-design-studio-bookmark",
@@ -396,6 +487,13 @@ window.DT_FEED = {
    "date": "2026-12-19T03:57:39.000Z"
   },
   {
+   "id": "l-behance-ft-x-nice-conceptual-illustrations",
+   "title": "FT x NiCE conceptual illustrations",
+   "url": "https://www.behance.net/gallery/260047539/FT-x-NiCE-conceptual-illustrations",
+   "source": "behance",
+   "date": "2026-12-19T01:30:06.000Z"
+  },
+  {
    "id": "l-awwwards-dwell-a-new-way-home",
    "title": "Dwell | A new way home",
    "url": "https://www.awwwards.com/sites/dwell-a-new-way-home",
@@ -410,11 +508,25 @@ window.DT_FEED = {
    "date": "2026-12-18T22:01:12.000Z"
   },
   {
+   "id": "l-behance-porsche-carrera-gt-rm-sothebys",
+   "title": "PORSCHE CARRERA GT - RM SOTHEBYS",
+   "url": "https://www.behance.net/gallery/258719093/PORSCHE-CARRERA-GT-RM-SOTHEBYS",
+   "source": "behance",
+   "date": "2026-12-18T21:02:22.000Z"
+  },
+  {
    "id": "l-abduzeedo-topographic-motion-design-behind-spotify-wrapped-2026",
    "title": "Topographic Motion Design Behind Spotify Wrapped 2026",
    "url": "https://abduzeedo.com/topographic-motion-design-behind-spotify-wrapped-2026/",
    "source": "abduzeedo",
    "date": "2026-12-18T20:55:57.000Z"
+  },
+  {
+   "id": "l-behance-selected-vector-illustrations",
+   "title": "Selected Vector Illustrations",
+   "url": "https://www.behance.net/gallery/94790741/Selected-Vector-Illustrations",
+   "source": "behance",
+   "date": "2026-12-18T17:00:06.000Z"
   },
   {
    "id": "l-abduzeedo-thredy-brand-identity-puts-flossing-culture",
@@ -431,11 +543,25 @@ window.DT_FEED = {
    "date": "2026-12-18T15:05:47.000Z"
   },
   {
+   "id": "l-behance-circuit",
+   "title": "Circuit",
+   "url": "https://www.behance.net/gallery/260078965/Circuit",
+   "source": "behance",
+   "date": "2026-12-18T13:00:05.000Z"
+  },
+  {
    "id": "l-onepagelove-lio-studio",
    "title": "Lio Studio",
    "url": "https://onepagelove.com/lio-studio",
    "source": "onepagelove",
    "date": "2026-12-18T11:54:09.000Z"
+  },
+  {
+   "id": "l-behance-rotten-industries",
+   "title": "ROTTEN INDUSTRIES",
+   "url": "https://www.behance.net/gallery/260022153/ROTTEN-INDUSTRIES",
+   "source": "behance",
+   "date": "2026-12-18T09:00:06.000Z"
   },
   {
    "id": "l-abduzeedo-inside-firmalt-agencys-brand-identity-starhaus",
@@ -445,11 +571,25 @@ window.DT_FEED = {
    "date": "2026-12-18T06:24:49.000Z"
   },
   {
+   "id": "l-behance-tessas-eplegard",
+   "title": "Tessas Eplegård",
+   "url": "https://www.behance.net/gallery/251849689/Tessas-Eplegard",
+   "source": "behance",
+   "date": "2026-12-18T05:00:05.000Z"
+  },
+  {
    "id": "l-abduzeedo-graphic-design-jkr-reimagines-new-york-philharmonic",
    "title": "Graphic Design: JKR Reimagines New York Philharmonic",
    "url": "https://abduzeedo.com/graphic-design-jkr-reimagines-new-york-philharmonic/",
    "source": "abduzeedo",
    "date": "2026-12-18T04:01:34.000Z"
+  },
+  {
+   "id": "l-behance-paris-act-ii",
+   "title": "PARIS, ACT II",
+   "url": "https://www.behance.net/gallery/259954621/PARIS-ACT-II",
+   "source": "behance",
+   "date": "2026-12-18T00:34:26.000Z"
   },
   {
    "id": "l-awwwards-booleansequence",
@@ -466,11 +606,25 @@ window.DT_FEED = {
    "date": "2026-12-17T22:01:40.000Z"
   },
   {
+   "id": "l-behance-the-hidden-gem-pt-iii",
+   "title": "The Hidden Gem, Pt. III",
+   "url": "https://www.behance.net/gallery/259748205/The-Hidden-Gem-Pt-III",
+   "source": "behance",
+   "date": "2026-12-17T20:30:10.000Z"
+  },
+  {
    "id": "l-abduzeedo-duo-kitchen-playful-packaging-design-aupe-design",
    "title": "Duo Kitchen: Playful Packaging Design by Aupe Design",
    "url": "https://abduzeedo.com/duo-kitchen-playful-packaging-design-aupe-design/",
    "source": "abduzeedo",
    "date": "2026-12-17T19:01:21.000Z"
+  },
+  {
+   "id": "l-behance-one-year-of-illustration-2026",
+   "title": "One Year of illustration | 2026",
+   "url": "https://www.behance.net/gallery/255054081/One-Year-of-illustration-2026",
+   "source": "behance",
+   "date": "2026-12-17T16:30:10.000Z"
   },
   {
    "id": "l-abduzeedo-grilli-type-unveils-sesame-sans-typeface",
@@ -494,11 +648,39 @@ window.DT_FEED = {
    "date": "2026-12-17T14:50:29.000Z"
   },
   {
+   "id": "l-behance-world-architecture-day",
+   "title": "World Architecture Day",
+   "url": "https://www.behance.net/gallery/254178049/World-Architecture-Day",
+   "source": "behance",
+   "date": "2026-12-17T12:30:05.000Z"
+  },
+  {
    "id": "l-onepagelove-ofici",
    "title": "Ofici",
    "url": "https://onepagelove.com/ofici",
    "source": "onepagelove",
    "date": "2026-12-17T11:18:40.000Z"
+  },
+  {
+   "id": "l-behance--x-",
+   "title": "?????? X ????",
+   "url": "https://www.behance.net/gallery/259973611/-X-",
+   "source": "behance",
+   "date": "2026-12-17T08:30:07.000Z"
+  },
+  {
+   "id": "l-behance-barraquer-magazine-2026",
+   "title": "Barraquer Magazine 2026",
+   "url": "https://www.behance.net/gallery/260065869/Barraquer-Magazine-2026",
+   "source": "behance",
+   "date": "2026-12-17T04:30:06.000Z"
+  },
+  {
+   "id": "l-behance-animal-world-cup",
+   "title": "Animal World Cup",
+   "url": "https://www.behance.net/gallery/18292315/Animal-World-Cup",
+   "source": "behance",
+   "date": "2026-12-17T00:30:05.000Z"
   },
   {
    "id": "l-awwwards-quynh-folio",
@@ -522,11 +704,25 @@ window.DT_FEED = {
    "date": "2026-12-16T22:01:20.000Z"
   },
   {
+   "id": "l-behance-chess-with-the-abyss-the-trabocchi",
+   "title": "Chess with the Abyss ? The Trabocchi",
+   "url": "https://www.behance.net/gallery/259860749/Chess-with-the-Abyss-The-Trabocchi",
+   "source": "behance",
+   "date": "2026-12-16T20:30:08.000Z"
+  },
+  {
    "id": "l-abduzeedo-sanity-bleed-visual-brand-identity-content-os",
    "title": "Sanity by Bleed: Visual Brand Identity for a Content OS",
    "url": "https://abduzeedo.com/sanity-bleed-visual-brand-identity-content-os/",
    "source": "abduzeedo",
    "date": "2026-12-16T19:01:20.000Z"
+  },
+  {
+   "id": "l-behance-uol-tilt-ai-behind-the-wheel",
+   "title": "UOL Tilt ? AI Behind the Wheel",
+   "url": "https://www.behance.net/gallery/259950037/UOL-Tilt-AI-Behind-the-Wheel",
+   "source": "behance",
+   "date": "2026-12-16T16:30:06.000Z"
   },
   {
    "id": "l-abduzeedo-space-doctors-brand-identity-tunes-culture",
@@ -543,6 +739,13 @@ window.DT_FEED = {
    "date": "2026-12-16T14:01:55.000Z"
   },
   {
+   "id": "l-behance-starhaus",
+   "title": "Starhaus",
+   "url": "https://www.behance.net/gallery/256202329/Starhaus",
+   "source": "behance",
+   "date": "2026-12-16T12:30:05.000Z"
+  },
+  {
    "id": "l-onepagelove-edge-drop",
    "title": "Edge Drop",
    "url": "https://onepagelove.com/edge-drop",
@@ -550,11 +753,32 @@ window.DT_FEED = {
    "date": "2026-12-16T11:24:32.000Z"
   },
   {
+   "id": "l-behance-who-will-tell-the-truth-digital-paintings",
+   "title": "Who will tell the truth? Digital paintings",
+   "url": "https://www.behance.net/gallery/260011255/Who-will-tell-the-truth-Digital-paintings",
+   "source": "behance",
+   "date": "2026-12-16T08:30:05.000Z"
+  },
+  {
+   "id": "l-behance-feq-2026",
+   "title": "FEQ 2026",
+   "url": "https://www.behance.net/gallery/260005069/FEQ-2026",
+   "source": "behance",
+   "date": "2026-12-16T04:30:06.000Z"
+  },
+  {
    "id": "l-abduzeedo-festival-dete-de-quebec-brand-identity-baillat-studio",
    "title": "Festival d'été de Québec: Brand Identity by Baillat Studio",
    "url": "https://abduzeedo.com/festival-dete-de-quebec-brand-identity-baillat-studio/",
    "source": "abduzeedo",
    "date": "2026-12-16T04:02:58.000Z"
+  },
+  {
+   "id": "l-behance-ha-ni-bam-sau-ph-phung-illustration",
+   "title": "H? N?I B?M SÁU PH? PH??NG - ILLUSTRATION",
+   "url": "https://www.behance.net/gallery/257664729/HA-NI-BAM-SAU-PH-PHUNG-ILLUSTRATION",
+   "source": "behance",
+   "date": "2026-12-16T00:30:07.000Z"
   },
   {
    "id": "l-awwwards-no-mercy-michel",
@@ -569,6 +793,13 @@ window.DT_FEED = {
    "url": "https://abduzeedo.com/outsidein-12-part-grid-graphic-design-studio-loutsis/",
    "source": "abduzeedo",
    "date": "2026-12-15T22:02:35.000Z"
+  },
+  {
+   "id": "l-behance-toyota-x-shane-jackson-dorian",
+   "title": "Toyota x Shane & Jackson Dorian",
+   "url": "https://www.behance.net/gallery/259842319/Toyota-x-Shane-Jackson-Dorian",
+   "source": "behance",
+   "date": "2026-12-15T20:30:06.000Z"
   },
   {
    "id": "l-abduzeedo-unno-mucho-precision-brand-identity-mountain-biking",
