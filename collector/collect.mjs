@@ -16,7 +16,7 @@ const web = u => { try { const x = new URL(u); return /^https?:$/.test(x.protoco
 export function parse(xml, src) {
   return [...xml.matchAll(/<item[\s>][\s\S]*?<\/item>/gi)].map(([it]) => {
     const body = decode(tag(it, 'content:encoded') || '') + decode(tag(it, 'description') || '');
-    const url = web(decode(tag(it, 'link'))), date = new Date(tag(it, 'pubDate') || tag(it, 'dc:date'));
+    const url = web(decode(tag(it, 'link'))), date = new Date(decode(tag(it, 'pubDate') || tag(it, 'dc:date')).trim());
     let title = text(tag(it, 'title')); if (src.strip) title = title.replace(src.strip, '');
     const image = src.images ? web(decode(body.match(/<img[^>]+src=["']([^"']+)/i)?.[1] || '')) : '';
     if (!url || !title || isNaN(date)) return null;
