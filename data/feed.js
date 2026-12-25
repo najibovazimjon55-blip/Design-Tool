@@ -1,29 +1,49 @@
 window.DT_FEED = {
- "updated": "2026-12-25T07:41:27.302Z",
+ "updated": "2026-12-25T19:20:22.187Z",
  "status": {
   "minimal": {
    "ok": true,
-   "at": "2026-12-25T07:41:27.286Z"
+   "at": "2026-12-25T19:20:22.169Z"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-25T07:41:25.931Z"
+   "at": "2026-12-25T19:20:20.454Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-25T07:41:25.844Z"
+   "at": "2026-12-25T19:20:20.547Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-25T07:41:25.799Z"
+   "at": "2026-12-25T19:20:20.489Z"
   },
   "abduzeedo": {
-   "ok": false,
-   "at": "2026-12-24T14:48:15.321Z",
-   "error": "в ленте нет работ"
+   "ok": true,
+   "at": "2026-12-25T19:20:20.483Z"
   }
  },
  "items": [
+  {
+   "id": "l-abduzeedo-masani-pizza-brand-identity-family-business",
+   "title": "Masani Pizza Brand Identity Is a Family Business",
+   "url": "https://abduzeedo.com/masani-pizza-brand-identity-family-business/",
+   "source": "abduzeedo",
+   "date": "2026-12-25T16:03:38.000Z"
+  },
+  {
+   "id": "l-abduzeedo-inside-evi-os-alien-philosophy-book-design",
+   "title": "Inside Evi O’s Alien Philosophy for Book Design",
+   "url": "https://abduzeedo.com/inside-evi-os-alien-philosophy-book-design/",
+   "source": "abduzeedo",
+   "date": "2026-12-25T14:01:24.000Z"
+  },
+  {
+   "id": "l-abduzeedo-graphic-design-uiwd-adapts-analogue-technical-sheet",
+   "title": "Graphic Design: U.I.WD. Adapts the Analogue Technical Sheet",
+   "url": "https://abduzeedo.com/graphic-design-uiwd-adapts-analogue-technical-sheet/",
+   "source": "abduzeedo",
+   "date": "2026-12-25T04:01:31.000Z"
+  },
   {
    "id": "l-minimal-hibrido",
    "title": "Híbrido",
@@ -37,6 +57,41 @@ window.DT_FEED = {
    "url": "https://www.awwwards.com/sites/oui-will-2",
    "source": "awwwards",
    "date": "2026-12-25T00:00:00.000Z"
+  },
+  {
+   "id": "l-abduzeedo-nike-digital-design-system-scalable-uiux-craft-instrument",
+   "title": "Nike Digital Design System: Scalable UI/UX Craft by Instrument",
+   "url": "https://abduzeedo.com/nike-digital-design-system-scalable-uiux-craft-instrument/",
+   "source": "abduzeedo",
+   "date": "2026-12-24T22:03:41.000Z"
+  },
+  {
+   "id": "l-abduzeedo-impossible-toronto-editorial-design-blok-design",
+   "title": "Impossible Toronto Editorial Design by Blok Design",
+   "url": "https://abduzeedo.com/impossible-toronto-editorial-design-blok-design/",
+   "source": "abduzeedo",
+   "date": "2026-12-24T19:58:36.000Z"
+  },
+  {
+   "id": "l-abduzeedo-nordiska-museet-brand-identity-bold-scandinavia",
+   "title": "Nordiska Museet Brand Identity by Bold Scandinavia",
+   "url": "https://abduzeedo.com/nordiska-museet-brand-identity-bold-scandinavia/",
+   "source": "abduzeedo",
+   "date": "2026-12-24T19:58:26.000Z"
+  },
+  {
+   "id": "l-abduzeedo-jurabein-illustrated-packaging-design-studio-pistache",
+   "title": "Jurabein: Illustrated Packaging Design by Studio Pistache",
+   "url": "https://abduzeedo.com/jurabein-illustrated-packaging-design-studio-pistache/",
+   "source": "abduzeedo",
+   "date": "2026-12-24T19:01:27.000Z"
+  },
+  {
+   "id": "l-abduzeedo-sharp-type-unveils-mr-shrimp-typeface",
+   "title": "Sharp Type Unveils the Mr. Shrimp Typeface",
+   "url": "https://abduzeedo.com/sharp-type-unveils-mr-shrimp-typeface/",
+   "source": "abduzeedo",
+   "date": "2026-12-24T16:06:01.000Z"
   },
   {
    "id": "l-abduzeedo-exe-architectural-constellation-brand-identity-bontemps",
