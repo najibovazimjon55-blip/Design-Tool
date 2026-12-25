@@ -1,21 +1,21 @@
 window.DT_FEED = {
- "updated": "2026-12-24T23:28:28.025Z",
+ "updated": "2026-12-25T07:41:27.302Z",
  "status": {
   "minimal": {
    "ok": true,
-   "at": "2026-12-24T23:28:27.863Z"
+   "at": "2026-12-25T07:41:27.286Z"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-24T23:28:26.825Z"
+   "at": "2026-12-25T07:41:25.931Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-24T23:28:26.530Z"
+   "at": "2026-12-25T07:41:25.844Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-24T23:28:26.638Z"
+   "at": "2026-12-25T07:41:25.799Z"
   },
   "abduzeedo": {
    "ok": false,
@@ -24,6 +24,20 @@ window.DT_FEED = {
   }
  },
  "items": [
+  {
+   "id": "l-minimal-hibrido",
+   "title": "Híbrido",
+   "url": "https://minimal.gallery/hibrido/",
+   "source": "minimal",
+   "date": "2026-12-25T03:57:01.000Z"
+  },
+  {
+   "id": "l-awwwards-oui-will-2",
+   "title": "Oui Will",
+   "url": "https://www.awwwards.com/sites/oui-will-2",
+   "source": "awwwards",
+   "date": "2026-12-25T00:00:00.000Z"
+  },
   {
    "id": "l-abduzeedo-exe-architectural-constellation-brand-identity-bontemps",
    "title": "Exe: Architectural Constellation Brand Identity by BonTemps",
