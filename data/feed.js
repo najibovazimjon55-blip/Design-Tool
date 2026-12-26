@@ -1,28 +1,91 @@
 window.DT_FEED = {
- "updated": "2026-12-25T19:20:22.187Z",
+ "updated": "2026-12-26T07:17:28.904Z",
  "status": {
   "minimal": {
    "ok": true,
-   "at": "2026-12-25T19:20:22.169Z"
+   "at": "2026-12-26T07:17:28.887Z"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-25T19:20:20.454Z"
+   "at": "2026-12-26T07:17:27.223Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-25T19:20:20.547Z"
+   "at": "2026-12-26T07:17:27.040Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-25T19:20:20.489Z"
+   "at": "2026-12-26T07:17:26.999Z"
   },
   "abduzeedo": {
    "ok": true,
-   "at": "2026-12-25T19:20:20.483Z"
+   "at": "2026-12-26T07:17:26.954Z"
   }
  },
  "items": [
+  {
+   "id": "l-abduzeedo-walk-thoughts-brand-identity-biomaterial-maker-gob",
+   "title": "Walk A Thought’s Brand Identity for Biomaterial Maker Gob",
+   "url": "https://abduzeedo.com/walk-thoughts-brand-identity-biomaterial-maker-gob/",
+   "source": "abduzeedo",
+   "date": "2026-12-26T04:01:22.000Z"
+  },
+  {
+   "id": "l-minimal-deji-ajetomobi",
+   "title": "Deji Ajetomobi",
+   "url": "https://minimal.gallery/deji-ajetomobi/",
+   "source": "minimal",
+   "date": "2026-12-26T03:58:44.000Z"
+  },
+  {
+   "id": "l-minimal-tacaloa",
+   "title": "Tacaloa",
+   "url": "https://minimal.gallery/tacaloa/",
+   "source": "minimal",
+   "date": "2026-12-26T03:57:49.000Z"
+  },
+  {
+   "id": "l-abduzeedo-graphic-design-santo-crafts-google-photos-recap-2026",
+   "title": "Graphic Design: Santo Crafts Google Photos Recap 2026",
+   "url": "https://abduzeedo.com/graphic-design-santo-crafts-google-photos-recap-2026/",
+   "source": "abduzeedo",
+   "date": "2026-12-26T01:01:54.000Z"
+  },
+  {
+   "id": "l-abduzeedo-terrane-bench-sculpted-bronze-industrial-design-brodie-neill",
+   "title": "Terrane Bench: Sculpted Bronze Industrial Design by Brodie Neill",
+   "url": "https://abduzeedo.com/terrane-bench-sculpted-bronze-industrial-design-brodie-neill/",
+   "source": "abduzeedo",
+   "date": "2026-12-25T22:01:08.000Z"
+  },
+  {
+   "id": "l-abduzeedo-daechung-park-brand-identity-studio-fnt-seoul",
+   "title": "Daechung Park Brand Identity by studio fnt in Seoul",
+   "url": "https://abduzeedo.com/daechung-park-brand-identity-studio-fnt-seoul/",
+   "source": "abduzeedo",
+   "date": "2026-12-25T19:39:43.000Z"
+  },
+  {
+   "id": "l-abduzeedo-work-co-book-design-order-marks-twelve-years",
+   "title": "Work & Co Book Design by Order Marks Twelve Years",
+   "url": "https://abduzeedo.com/work-co-book-design-order-marks-twelve-years/",
+   "source": "abduzeedo",
+   "date": "2026-12-25T19:39:32.000Z"
+  },
+  {
+   "id": "l-abduzeedo-burgez-gold-foil-brand-identity-auge-design",
+   "title": "Burgez: Gold-Foil Brand Identity by Auge Design",
+   "url": "https://abduzeedo.com/burgez-gold-foil-brand-identity-auge-design/",
+   "source": "abduzeedo",
+   "date": "2026-12-25T19:11:55.000Z"
+  },
+  {
+   "id": "l-abduzeedo-ojala-hand-painted-street-food-brand-identity-wedge",
+   "title": "Ojala: Hand-Painted Street-Food Brand Identity by Wedge",
+   "url": "https://abduzeedo.com/ojala-hand-painted-street-food-brand-identity-wedge/",
+   "source": "abduzeedo",
+   "date": "2026-12-25T19:01:20.000Z"
+  },
   {
    "id": "l-abduzeedo-masani-pizza-brand-identity-family-business",
    "title": "Masani Pizza Brand Identity Is a Family Business",
