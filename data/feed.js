@@ -1,28 +1,77 @@
 window.DT_FEED = {
- "updated": "2026-12-26T07:17:28.904Z",
+ "updated": "2026-12-26T18:06:27.277Z",
  "status": {
   "minimal": {
    "ok": true,
-   "at": "2026-12-26T07:17:28.887Z"
+   "at": "2026-12-26T18:06:27.261Z"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-26T07:17:27.223Z"
+   "at": "2026-12-26T18:06:25.761Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-26T07:17:27.040Z"
+   "at": "2026-12-26T18:06:25.519Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-26T07:17:26.999Z"
+   "at": "2026-12-26T18:06:25.381Z"
   },
   "abduzeedo": {
    "ok": true,
-   "at": "2026-12-26T07:17:26.954Z"
+   "at": "2026-12-26T18:06:25.311Z"
   }
  },
  "items": [
+  {
+   "id": "l-abduzeedo-ford-mustang-gtd-motion-design-manvsmachine",
+   "title": "Ford Mustang GTD Motion Design by ManvsMachine",
+   "url": "https://abduzeedo.com/ford-mustang-gtd-motion-design-manvsmachine/",
+   "source": "abduzeedo",
+   "date": "2026-12-26T17:26:08.000Z"
+  },
+  {
+   "id": "l-abduzeedo-cowboy-space-corp-visual-identity-smith-diction",
+   "title": "Cowboy Space Corp. Visual Identity by Smith & Diction",
+   "url": "https://abduzeedo.com/cowboy-space-corp-visual-identity-smith-diction/",
+   "source": "abduzeedo",
+   "date": "2026-12-26T17:25:56.000Z"
+  },
+  {
+   "id": "l-abduzeedo-promenaden-brand-identity-snohetta-oslo",
+   "title": "Promenaden Brand Identity by Snøhetta in Oslo",
+   "url": "https://abduzeedo.com/promenaden-brand-identity-snohetta-oslo/",
+   "source": "abduzeedo",
+   "date": "2026-12-26T17:25:46.000Z"
+  },
+  {
+   "id": "l-abduzeedo-aesop-digital-storefront-calm-web-design-work-co",
+   "title": "Aesop Digital Storefront: Calm Web Design by Work & Co",
+   "url": "https://abduzeedo.com/aesop-digital-storefront-calm-web-design-work-co/",
+   "source": "abduzeedo",
+   "date": "2026-12-26T17:06:31.000Z"
+  },
+  {
+   "id": "l-abduzeedo-inside-big-atlas-editorial-design-studio-vedet",
+   "title": "Inside the BIG Atlas Editorial Design by Studio Vedèt",
+   "url": "https://abduzeedo.com/inside-big-atlas-editorial-design-studio-vedet/",
+   "source": "abduzeedo",
+   "date": "2026-12-26T16:04:29.000Z"
+  },
+  {
+   "id": "l-abduzeedo-cofo-friend-warm-neo-grotesque-typography-maria-doreuli",
+   "title": "CoFo Friend: Warm Neo-Grotesque Typography by Maria Doreuli",
+   "url": "https://abduzeedo.com/cofo-friend-warm-neo-grotesque-typography-maria-doreuli/",
+   "source": "abduzeedo",
+   "date": "2026-12-26T14:01:18.000Z"
+  },
+  {
+   "id": "l-onepagelove-don",
+   "title": "Don",
+   "url": "https://onepagelove.com/don",
+   "source": "onepagelove",
+   "date": "2026-12-26T11:52:27.000Z"
+  },
   {
    "id": "l-abduzeedo-walk-thoughts-brand-identity-biomaterial-maker-gob",
    "title": "Walk A Thought’s Brand Identity for Biomaterial Maker Gob",
@@ -50,6 +99,13 @@ window.DT_FEED = {
    "url": "https://abduzeedo.com/graphic-design-santo-crafts-google-photos-recap-2026/",
    "source": "abduzeedo",
    "date": "2026-12-26T01:01:54.000Z"
+  },
+  {
+   "id": "l-awwwards-fitosauna",
+   "title": "Fitosauna",
+   "url": "https://www.awwwards.com/sites/fitosauna",
+   "source": "awwwards",
+   "date": "2026-12-26T00:00:00.000Z"
   },
   {
    "id": "l-abduzeedo-terrane-bench-sculpted-bronze-industrial-design-brodie-neill",
