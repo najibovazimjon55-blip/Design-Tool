@@ -1,21 +1,22 @@
 window.DT_FEED = {
- "updated": "2026-12-27T07:17:04.501Z",
+ "updated": "2026-12-27T14:41:16.499Z",
  "status": {
   "minimal": {
-   "ok": true,
-   "at": "2026-12-27T07:17:04.439Z"
+   "ok": false,
+   "at": "2026-12-27T07:17:04.439Z",
+   "error": "ответ 415"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-27T07:17:02.893Z"
+   "at": "2026-12-27T14:41:16.313Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-27T07:17:02.970Z"
+   "at": "2026-12-27T14:41:15.848Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-27T07:17:02.969Z"
+   "at": "2026-12-27T14:41:15.917Z"
   },
   "abduzeedo": {
    "ok": false,
@@ -24,6 +25,27 @@ window.DT_FEED = {
   }
  },
  "items": [
+  {
+   "id": "l-behance-punto",
+   "title": "Punto",
+   "url": "https://www.behance.net/gallery/260107161/Punto",
+   "source": "behance",
+   "date": "2026-12-27T11:30:03.000Z"
+  },
+  {
+   "id": "l-onepagelove-andika-dwi-saputra",
+   "title": "Andika Dwi Saputra",
+   "url": "https://onepagelove.com/andika-dwi-saputra",
+   "source": "onepagelove",
+   "date": "2026-12-27T11:28:23.000Z"
+  },
+  {
+   "id": "l-behance-x-men-vol2",
+   "title": "X-Men Vol.2",
+   "url": "https://www.behance.net/gallery/260298769/X-Men-Vol2",
+   "source": "behance",
+   "date": "2026-12-27T07:30:07.000Z"
+  },
   {
    "id": "l-minimal-hans-pelle-jart",
    "title": "Hans Pelle Jart",
@@ -44,6 +66,13 @@ window.DT_FEED = {
    "url": "https://www.behance.net/gallery/260360925/FGD-Marus-CoffeeBrand-Visual-Refresh",
    "source": "behance",
    "date": "2026-12-27T03:30:07.000Z"
+  },
+  {
+   "id": "l-awwwards-adam-perlis",
+   "title": "Adam Perlis",
+   "url": "https://www.awwwards.com/sites/adam-perlis",
+   "source": "awwwards",
+   "date": "2026-12-27T00:00:00.000Z"
   },
   {
    "id": "l-behance-never-fade-into-nothingness",
