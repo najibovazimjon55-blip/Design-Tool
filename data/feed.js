@@ -1,21 +1,21 @@
 window.DT_FEED = {
- "updated": "2026-12-26T22:48:36.870Z",
+ "updated": "2026-12-27T07:17:04.501Z",
  "status": {
   "minimal": {
    "ok": true,
-   "at": "2026-12-26T22:48:36.845Z"
+   "at": "2026-12-27T07:17:04.439Z"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-26T22:48:35.268Z"
+   "at": "2026-12-27T07:17:02.893Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-26T22:48:35.384Z"
+   "at": "2026-12-27T07:17:02.970Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-26T22:48:35.257Z"
+   "at": "2026-12-27T07:17:02.969Z"
   },
   "abduzeedo": {
    "ok": false,
@@ -24,6 +24,34 @@ window.DT_FEED = {
   }
  },
  "items": [
+  {
+   "id": "l-minimal-hans-pelle-jart",
+   "title": "Hans Pelle Jart",
+   "url": "https://minimal.gallery/hans-pelle-jart/",
+   "source": "minimal",
+   "date": "2026-12-27T03:58:44.000Z"
+  },
+  {
+   "id": "l-minimal-tar",
+   "title": "TAR",
+   "url": "https://minimal.gallery/tar/",
+   "source": "minimal",
+   "date": "2026-12-27T03:57:08.000Z"
+  },
+  {
+   "id": "l-behance-fgd-marus-coffeebrand-visual-refresh",
+   "title": "FGD&Marus Coffee??????????Brand Visual Refresh",
+   "url": "https://www.behance.net/gallery/260360925/FGD-Marus-CoffeeBrand-Visual-Refresh",
+   "source": "behance",
+   "date": "2026-12-27T03:30:07.000Z"
+  },
+  {
+   "id": "l-behance-never-fade-into-nothingness",
+   "title": "Never Fade Into Nothingness",
+   "url": "https://www.behance.net/gallery/260265819/Never-Fade-Into-Nothingness",
+   "source": "behance",
+   "date": "2026-12-26T23:30:05.000Z"
+  },
   {
    "id": "l-abduzeedo-ford-mustang-gtd-motion-design-manvsmachine",
    "title": "Ford Mustang GTD Motion Design by ManvsMachine",
