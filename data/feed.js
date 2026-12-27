@@ -1,30 +1,98 @@
 window.DT_FEED = {
- "updated": "2026-12-27T14:41:16.499Z",
+ "updated": "2026-12-27T22:53:27.873Z",
  "status": {
   "minimal": {
-   "ok": false,
-   "at": "2026-12-27T07:17:04.439Z",
-   "error": "ответ 415"
+   "ok": true,
+   "at": "2026-12-27T22:53:27.854Z"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-27T14:41:16.313Z"
+   "at": "2026-12-27T22:53:25.978Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-27T14:41:15.848Z"
+   "at": "2026-12-27T22:53:25.892Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-27T14:41:15.917Z"
+   "at": "2026-12-27T22:53:26.104Z"
   },
   "abduzeedo": {
-   "ok": false,
-   "at": "2026-12-26T18:06:25.311Z",
-   "error": "в ленте нет работ"
+   "ok": true,
+   "at": "2026-12-27T22:53:25.921Z"
   }
  },
  "items": [
+  {
+   "id": "l-abduzeedo-editorial-design-daniel-lindhs-dali-fragrance-dsection",
+   "title": "Editorial Design: Daniel Lindh’s Dali Fragrance for Dsection",
+   "url": "https://abduzeedo.com/editorial-design-daniel-lindhs-dali-fragrance-dsection/",
+   "source": "abduzeedo",
+   "date": "2026-12-27T22:01:17.000Z"
+  },
+  {
+   "id": "l-behance-bonbonmot-confectionery-truffle-packaging-identity",
+   "title": "BONBONMOT ? Confectionery, Truffle & Packaging Identity",
+   "url": "https://www.behance.net/gallery/260405323/BONBONMOT-Confectionery-Truffle-Packaging-Identity",
+   "source": "behance",
+   "date": "2026-12-27T19:30:06.000Z"
+  },
+  {
+   "id": "l-abduzeedo-graphic-design-jake-foremans-surreal-stippled-posters",
+   "title": "Graphic Design: Jake Foreman’s Surreal Stippled Posters",
+   "url": "https://abduzeedo.com/graphic-design-jake-foremans-surreal-stippled-posters/",
+   "source": "abduzeedo",
+   "date": "2026-12-27T19:01:33.000Z"
+  },
+  {
+   "id": "l-abduzeedo-artfad-awards-campaign-identity-hey-studio",
+   "title": "ArtFad Awards Campaign Identity by Hey Studio",
+   "url": "https://abduzeedo.com/artfad-awards-campaign-identity-hey-studio/",
+   "source": "abduzeedo",
+   "date": "2026-12-27T18:10:26.000Z"
+  },
+  {
+   "id": "l-abduzeedo-spin-brand-identity-regular-practice-london",
+   "title": "Spin Brand Identity by Regular Practice in London",
+   "url": "https://abduzeedo.com/spin-brand-identity-regular-practice-london/",
+   "source": "abduzeedo",
+   "date": "2026-12-27T17:42:19.000Z"
+  },
+  {
+   "id": "l-abduzeedo-eurapco-human-centered-brand-identity-mucho",
+   "title": "Eurapco: Human-Centered Brand Identity by Mucho",
+   "url": "https://abduzeedo.com/eurapco-human-centered-brand-identity-mucho/",
+   "source": "abduzeedo",
+   "date": "2026-12-27T17:01:32.000Z"
+  },
+  {
+   "id": "l-abduzeedo-punto-40th-anniversary-brand-identity-forma-co",
+   "title": "Punto: 40th Anniversary Brand Identity by Forma & Co",
+   "url": "https://abduzeedo.com/punto-40th-anniversary-brand-identity-forma-co/",
+   "source": "abduzeedo",
+   "date": "2026-12-27T16:55:37.000Z"
+  },
+  {
+   "id": "l-abduzeedo-buck-unveils-oscar-health-brand-identity",
+   "title": "BUCK Unveils the Oscar Health Brand Identity",
+   "url": "https://abduzeedo.com/buck-unveils-oscar-health-brand-identity/",
+   "source": "abduzeedo",
+   "date": "2026-12-27T16:08:58.000Z"
+  },
+  {
+   "id": "l-behance-illustrations-2026",
+   "title": "Illustrations 2026",
+   "url": "https://www.behance.net/gallery/260154705/Illustrations-2026",
+   "source": "behance",
+   "date": "2026-12-27T15:30:05.000Z"
+  },
+  {
+   "id": "l-abduzeedo-best-week-studio-dumbar-production-type-and-wedge",
+   "title": "Best of the Week: Studio Dumbar, Production Type, and Wedge",
+   "url": "https://abduzeedo.com/best-week-studio-dumbar-production-type-and-wedge/",
+   "source": "abduzeedo",
+   "date": "2026-12-27T14:04:03.000Z"
+  },
   {
    "id": "l-behance-punto",
    "title": "Punto",
@@ -45,6 +113,13 @@ window.DT_FEED = {
    "url": "https://www.behance.net/gallery/260298769/X-Men-Vol2",
    "source": "behance",
    "date": "2026-12-27T07:30:07.000Z"
+  },
+  {
+   "id": "l-abduzeedo-sanity-media-library-product-design-bakken-baeck",
+   "title": "Sanity Media Library: Product Design by Bakken & Bæck",
+   "url": "https://abduzeedo.com/sanity-media-library-product-design-bakken-baeck/",
+   "source": "abduzeedo",
+   "date": "2026-12-27T04:05:14.000Z"
   },
   {
    "id": "l-minimal-hans-pelle-jart",
@@ -68,6 +143,13 @@ window.DT_FEED = {
    "date": "2026-12-27T03:30:07.000Z"
   },
   {
+   "id": "l-abduzeedo-piropo-hot-sauce-expressive-packaging-design-oveja-remi",
+   "title": "Piropo Hot Sauce: Expressive Packaging Design by Oveja & Remi",
+   "url": "https://abduzeedo.com/piropo-hot-sauce-expressive-packaging-design-oveja-remi/",
+   "source": "abduzeedo",
+   "date": "2026-12-27T01:01:07.000Z"
+  },
+  {
    "id": "l-awwwards-adam-perlis",
    "title": "Adam Perlis",
    "url": "https://www.awwwards.com/sites/adam-perlis",
@@ -80,6 +162,20 @@ window.DT_FEED = {
    "url": "https://www.behance.net/gallery/260265819/Never-Fade-Into-Nothingness",
    "source": "behance",
    "date": "2026-12-26T23:30:05.000Z"
+  },
+  {
+   "id": "l-abduzeedo-editorial-design-ecal-and-artcenters-typographic-atlas",
+   "title": "Editorial Design: ECAL and ArtCenter's Typographic Atlas",
+   "url": "https://abduzeedo.com/editorial-design-ecal-and-artcenters-typographic-atlas/",
+   "source": "abduzeedo",
+   "date": "2026-12-26T22:01:59.000Z"
+  },
+  {
+   "id": "l-abduzeedo-raws-racing-inspired-brand-identity-tunel-studio",
+   "title": ".raw’s Racing-Inspired Brand Identity for Tunel Studio",
+   "url": "https://abduzeedo.com/raws-racing-inspired-brand-identity-tunel-studio/",
+   "source": "abduzeedo",
+   "date": "2026-12-26T19:01:44.000Z"
   },
   {
    "id": "l-abduzeedo-ford-mustang-gtd-motion-design-manvsmachine",
@@ -122,6 +218,13 @@ window.DT_FEED = {
    "url": "https://abduzeedo.com/cofo-friend-warm-neo-grotesque-typography-maria-doreuli/",
    "source": "abduzeedo",
    "date": "2026-12-26T14:01:18.000Z"
+  },
+  {
+   "id": "l-onepagelove-dont-do-drugs-studio",
+   "title": "Don’t Do Drugs Studio",
+   "url": "https://onepagelove.com/dont-do-drugs-studio",
+   "source": "onepagelove",
+   "date": "2026-12-26T11:52:27.000Z"
   },
   {
    "id": "l-onepagelove-don",
