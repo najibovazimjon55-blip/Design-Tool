@@ -1,28 +1,71 @@
 window.DT_FEED = {
- "updated": "2026-12-27T22:53:27.873Z",
+ "updated": "2026-12-28T08:08:38.204Z",
  "status": {
   "minimal": {
    "ok": true,
-   "at": "2026-12-27T22:53:27.854Z"
+   "at": "2026-12-28T08:08:38.153Z"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-27T22:53:25.978Z"
+   "at": "2026-12-28T08:08:36.880Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-27T22:53:25.892Z"
+   "at": "2026-12-28T08:08:36.533Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-27T22:53:26.104Z"
+   "at": "2026-12-28T08:08:36.738Z"
   },
   "abduzeedo": {
-   "ok": true,
-   "at": "2026-12-27T22:53:25.921Z"
+   "ok": false,
+   "at": "2026-12-27T22:53:25.921Z",
+   "error": "в ленте нет работ"
   }
  },
  "items": [
+  {
+   "id": "l-behance-grace-green",
+   "title": "Grace & Green",
+   "url": "https://www.behance.net/gallery/260503683/Grace-Green",
+   "source": "behance",
+   "date": "2026-12-28T07:30:06.000Z"
+  },
+  {
+   "id": "l-minimal-systra-studios",
+   "title": "Systra Studios",
+   "url": "https://minimal.gallery/systra-studios/",
+   "source": "minimal",
+   "date": "2026-12-28T03:58:04.000Z"
+  },
+  {
+   "id": "l-minimal-our-lifes-work",
+   "title": "Our Life’s Work",
+   "url": "https://minimal.gallery/our-lifes-work/",
+   "source": "minimal",
+   "date": "2026-12-28T03:57:04.000Z"
+  },
+  {
+   "id": "l-behance-four",
+   "title": "four",
+   "url": "https://www.behance.net/gallery/255622347/four",
+   "source": "behance",
+   "date": "2026-12-28T03:30:05.000Z"
+  },
+  {
+   "id": "l-awwwards-vonder",
+   "title": "VONDER",
+   "url": "https://www.awwwards.com/sites/vonder",
+   "source": "awwwards",
+   "date": "2026-12-28T00:00:00.000Z"
+  },
+  {
+   "id": "l-behance-aston-martin-vantage",
+   "title": "Aston Martin Vantage",
+   "url": "https://www.behance.net/gallery/260249945/Aston-Martin-Vantage",
+   "source": "behance",
+   "date": "2026-12-27T23:30:04.000Z"
+  },
   {
    "id": "l-abduzeedo-editorial-design-daniel-lindhs-dali-fragrance-dsection",
    "title": "Editorial Design: Daniel Lindh’s Dali Fragrance for Dsection",
