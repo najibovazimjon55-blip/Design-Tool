@@ -1,21 +1,22 @@
 window.DT_FEED = {
- "updated": "2026-12-28T08:08:38.204Z",
+ "updated": "2026-12-28T23:23:57.297Z",
  "status": {
   "minimal": {
-   "ok": true,
-   "at": "2026-12-28T08:08:38.153Z"
+   "ok": false,
+   "at": "2026-12-28T08:08:38.153Z",
+   "error": "ответ 415"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-28T08:08:36.880Z"
+   "at": "2026-12-28T23:23:56.653Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-28T08:08:36.533Z"
+   "at": "2026-12-28T23:23:56.564Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-28T08:08:36.738Z"
+   "at": "2026-12-28T23:23:56.627Z"
   },
   "abduzeedo": {
    "ok": false,
@@ -24,6 +25,27 @@ window.DT_FEED = {
   }
  },
  "items": [
+  {
+   "id": "l-behance-samsung-merch-i-brought-the-light",
+   "title": "Samsung Merch: I Brought the Light",
+   "url": "https://www.behance.net/gallery/260514403/Samsung-Merch-I-Brought-the-Light",
+   "source": "behance",
+   "date": "2026-12-28T21:30:05.000Z"
+  },
+  {
+   "id": "l-behance-kosmic-friends",
+   "title": "Kosmic friends",
+   "url": "https://www.behance.net/gallery/260522017/Kosmic-friends",
+   "source": "behance",
+   "date": "2026-12-28T13:30:05.000Z"
+  },
+  {
+   "id": "l-onepagelove-lorenzo-dossi",
+   "title": "Lorenzo Dossi",
+   "url": "https://onepagelove.com/lorenzo-dossi",
+   "source": "onepagelove",
+   "date": "2026-12-28T11:23:31.000Z"
+  },
   {
    "id": "l-behance-grace-green",
    "title": "Grace & Green",
