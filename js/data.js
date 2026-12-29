@@ -20,7 +20,7 @@ DT.sources = [
   { id: 'onepagelove', name: 'One Page Love', url: 'onepagelove.com', what: 'Одностраничные сайты', live: true, on: true, week: 0 },
   { id: 'fwa', name: 'FWA', url: 'thefwa.com', what: 'Победители премии FWA', live: true, on: true, week: 0 },
   { id: 'siteinspire', name: 'Siteinspire', url: 'siteinspire.com', what: 'Отобранные вручную сайты', live: true, on: true, week: 16 },
-  { id: 'lapa', name: 'Lapa Ninja', url: 'lapa.ninja', what: 'Лендинги', live: true, on: true, week: 0 },
+  { id: 'lapa', name: 'Lapa Ninja', url: 'lapa.ninja', what: 'Сайт не пускает сборщик', on: true, week: 0, slow: true },
   { id: 'behance', name: 'Behance', url: 'behance.net', what: 'Проекты из открытой ленты', live: true, on: true, week: 92 },
   { id: 'abduzeedo', name: 'Abduzeedo', url: 'abduzeedo.com', what: 'Брендинг, шрифты, упаковка', live: true, on: true, week: 0 },
   { id: 'landbook', name: 'Land-book', url: 'land-book.com', what: 'Лендинги. Нужно письменное согласие', on: true, week: 25 },
