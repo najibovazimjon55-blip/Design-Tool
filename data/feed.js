@@ -1,33 +1,33 @@
 window.DT_FEED = {
- "updated": "2026-12-29T10:25:47.487Z",
+ "updated": "2026-12-29T20:48:08.222Z",
  "status": {
   "minimal": {
    "ok": true,
-   "at": "2026-12-29T10:25:47.469Z"
+   "at": "2026-12-29T20:48:08.201Z"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-29T10:25:46.089Z"
+   "at": "2026-12-29T20:48:06.954Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-29T10:25:45.867Z"
+   "at": "2026-12-29T20:48:06.835Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-29T10:25:46.035Z"
+   "at": "2026-12-29T20:48:07.008Z"
   },
   "abduzeedo": {
    "ok": true,
-   "at": "2026-12-29T10:25:45.948Z"
+   "at": "2026-12-29T20:48:07.006Z"
   },
   "siteinspire": {
    "ok": true,
-   "at": "2026-12-29T10:25:45.864Z"
+   "at": "2026-12-29T20:48:06.721Z"
   },
   "fwa": {
    "ok": true,
-   "at": "2026-12-29T10:25:45.994Z"
+   "at": "2026-12-29T20:48:06.935Z"
   },
   "lapa": {
    "ok": false,
@@ -36,6 +36,83 @@ window.DT_FEED = {
   }
  },
  "items": [
+  {
+   "id": "l-abduzeedo-heartland-book-design-mother-design",
+   "title": "Heartland Book Design by Mother Design",
+   "url": "https://abduzeedo.com/heartland-book-design-mother-design/",
+   "source": "abduzeedo",
+   "date": "2026-12-29T20:20:53.000Z"
+  },
+  {
+   "id": "l-abduzeedo-cash-pony-packaging-design",
+   "title": "Packaging Design: Cash Pony Club by Foreign Policy",
+   "url": "https://abduzeedo.com/cash-pony-packaging-design/",
+   "source": "abduzeedo",
+   "date": "2026-12-29T19:42:54.000Z"
+  },
+  {
+   "id": "l-abduzeedo-lot61-architectural-coffee-packaging-design-smorgasbord",
+   "title": "LOT61: Architectural Coffee Packaging Design by Smörgåsbord",
+   "url": "https://abduzeedo.com/lot61-architectural-coffee-packaging-design-smorgasbord/",
+   "source": "abduzeedo",
+   "date": "2026-12-29T19:02:30.000Z"
+  },
+  {
+   "id": "l-siteinspire-13738-study",
+   "title": "STUDY",
+   "url": "https://www.siteinspire.com/website/13738-study",
+   "source": "siteinspire",
+   "date": "2026-12-29T18:00:00.000Z"
+  },
+  {
+   "id": "l-behance-wind-and-cloth",
+   "title": "WIND AND CLOTH.",
+   "url": "https://www.behance.net/gallery/260425829/WIND-AND-CLOTH",
+   "source": "behance",
+   "date": "2026-12-29T17:30:05.000Z"
+  },
+  {
+   "id": "l-abduzeedo-grace-green-packaging-design-two-times-elliott",
+   "title": "Grace & Green Packaging Design by Two Times Elliott",
+   "url": "https://abduzeedo.com/grace-green-packaging-design-two-times-elliott/",
+   "source": "abduzeedo",
+   "date": "2026-12-29T17:22:42.000Z"
+  },
+  {
+   "id": "l-abduzeedo-graphic-design-supersystemes-typographic-poster-systems",
+   "title": "Graphic Design: Supersystème’s Typographic Poster Systems",
+   "url": "https://abduzeedo.com/graphic-design-supersystemes-typographic-poster-systems/",
+   "source": "abduzeedo",
+   "date": "2026-12-29T17:02:54.000Z"
+  },
+  {
+   "id": "l-abduzeedo-jewel-brand-identity-nostalgia-plus-engineering",
+   "title": "Jewel Brand Identity Is Nostalgia Plus Engineering",
+   "url": "https://abduzeedo.com/jewel-brand-identity-nostalgia-plus-engineering/",
+   "source": "abduzeedo",
+   "date": "2026-12-29T16:04:55.000Z"
+  },
+  {
+   "id": "l-siteinspire-13737-bravo-musique",
+   "title": "Bravo Musique",
+   "url": "https://www.siteinspire.com/website/13737-bravo-musique",
+   "source": "siteinspire",
+   "date": "2026-12-29T14:00:00.000Z"
+  },
+  {
+   "id": "l-behance-menopages",
+   "title": "Menopages",
+   "url": "https://www.behance.net/gallery/260338793/Menopages",
+   "source": "behance",
+   "date": "2026-12-29T13:30:06.000Z"
+  },
+  {
+   "id": "l-onepagelove-laurent-del-rey",
+   "title": "laurent del rey",
+   "url": "https://onepagelove.com/laurent-del-rey",
+   "source": "onepagelove",
+   "date": "2026-12-29T11:06:16.000Z"
+  },
   {
    "id": "l-siteinspire-13736-present-future-architects",
    "title": "Present Future Architects",
