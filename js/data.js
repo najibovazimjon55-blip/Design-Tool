@@ -18,12 +18,14 @@ DT.sources = [
   { id: 'awwwards', name: 'Awwwards', url: 'awwwards.com', what: 'Сайт дня, выходит ежедневно', live: true, on: true, week: 31 },
   { id: 'minimal', name: 'Minimal Gallery', url: 'minimal.gallery', what: 'Минималистичные сайты', live: true, on: true, week: 0 },
   { id: 'onepagelove', name: 'One Page Love', url: 'onepagelove.com', what: 'Одностраничные сайты', live: true, on: true, week: 0 },
+  { id: 'fwa', name: 'FWA', url: 'thefwa.com', what: 'Победители премии FWA', live: true, on: true, week: 0 },
+  { id: 'siteinspire', name: 'Siteinspire', url: 'siteinspire.com', what: 'Отобранные вручную сайты', live: true, on: true, week: 16 },
+  { id: 'lapa', name: 'Lapa Ninja', url: 'lapa.ninja', what: 'Лендинги', live: true, on: true, week: 0 },
   { id: 'behance', name: 'Behance', url: 'behance.net', what: 'Проекты из открытой ленты', live: true, on: true, week: 92 },
   { id: 'abduzeedo', name: 'Abduzeedo', url: 'abduzeedo.com', what: 'Брендинг, шрифты, упаковка', live: true, on: true, week: 0 },
   { id: 'landbook', name: 'Land-book', url: 'land-book.com', what: 'Лендинги. Нужно письменное согласие', on: true, week: 25 },
   { id: 'dprofile', name: 'Dprofile', url: 'dprofile.ru', what: 'Открытую ленту не нашли', on: true, week: 48 },
-  { id: 'dribbble', name: 'Dribbble', url: 'dribbble.com', what: 'API отдаёт только свои работы', on: true, week: 43 },
-  { id: 'siteinspire', name: 'Siteinspire', url: 'siteinspire.com', what: 'На сайте нет открытой ленты', on: true, week: 16, slow: true }
+  { id: 'dribbble', name: 'Dribbble', url: 'dribbble.com', what: 'API отдаёт только свои работы', on: true, week: 43 }
 ];
 
 DT.collections = [
