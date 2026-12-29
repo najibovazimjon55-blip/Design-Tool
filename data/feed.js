@@ -1,36 +1,111 @@
 window.DT_FEED = {
- "updated": "2026-12-28T23:23:57.297Z",
+ "updated": "2026-12-29T08:21:51.065Z",
  "status": {
   "minimal": {
-   "ok": false,
-   "at": "2026-12-28T08:08:38.153Z",
-   "error": "ответ 415"
+   "ok": true,
+   "at": "2026-12-29T08:21:51.052Z"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-28T23:23:56.653Z"
+   "at": "2026-12-29T08:21:48.932Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-28T23:23:56.564Z"
+   "at": "2026-12-29T08:21:48.515Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-28T23:23:56.627Z"
+   "at": "2026-12-29T08:21:48.659Z"
   },
   "abduzeedo": {
-   "ok": false,
-   "at": "2026-12-27T22:53:25.921Z",
-   "error": "в ленте нет работ"
+   "ok": true,
+   "at": "2026-12-29T08:21:48.613Z"
   }
  },
  "items": [
+  {
+   "id": "l-behance-the-ever-glorious",
+   "title": "The Ever Glorious",
+   "url": "https://www.behance.net/gallery/260406149/The-Ever-Glorious",
+   "source": "behance",
+   "date": "2026-12-29T05:30:07.000Z"
+  },
+  {
+   "id": "l-minimal-sylvain-monchoce",
+   "title": "Sylvain Monchocé",
+   "url": "https://minimal.gallery/sylvain-monchoce/",
+   "source": "minimal",
+   "date": "2026-12-29T03:58:12.000Z"
+  },
+  {
+   "id": "l-minimal-figaro",
+   "title": "FIGARO",
+   "url": "https://minimal.gallery/figaro/",
+   "source": "minimal",
+   "date": "2026-12-29T03:57:06.000Z"
+  },
+  {
+   "id": "l-behance-personal-2026",
+   "title": "Personal 2026",
+   "url": "https://www.behance.net/gallery/259938517/Personal-2026",
+   "source": "behance",
+   "date": "2026-12-29T01:30:06.000Z"
+  },
+  {
+   "id": "l-abduzeedo-masani-pizza-retro-brand-identity-saint-urbain",
+   "title": "Masani Pizza: Retro Brand Identity by Saint Urbain",
+   "url": "https://abduzeedo.com/masani-pizza-retro-brand-identity-saint-urbain/",
+   "source": "abduzeedo",
+   "date": "2026-12-29T01:02:51.000Z"
+  },
+  {
+   "id": "l-awwwards-route-66-centennial",
+   "title": "Route 66 - Centennial",
+   "url": "https://www.awwwards.com/sites/route-66-centennial",
+   "source": "awwwards",
+   "date": "2026-12-29T00:00:00.000Z"
+  },
+  {
+   "id": "l-abduzeedo-racquet-magazine-editorial-design-lucas-dorado",
+   "title": "Racquet Magazine: Editorial Design by Lucas Dorado",
+   "url": "https://abduzeedo.com/racquet-magazine-editorial-design-lucas-dorado/",
+   "source": "abduzeedo",
+   "date": "2026-12-28T22:02:47.000Z"
+  },
   {
    "id": "l-behance-samsung-merch-i-brought-the-light",
    "title": "Samsung Merch: I Brought the Light",
    "url": "https://www.behance.net/gallery/260514403/Samsung-Merch-I-Brought-the-Light",
    "source": "behance",
    "date": "2026-12-28T21:30:05.000Z"
+  },
+  {
+   "id": "l-abduzeedo-tekla-sustainable-luxury-packaging-design-goods",
+   "title": "Tekla: Sustainable Luxury Packaging Design by Goods",
+   "url": "https://abduzeedo.com/tekla-sustainable-luxury-packaging-design-goods/",
+   "source": "abduzeedo",
+   "date": "2026-12-28T19:01:18.000Z"
+  },
+  {
+   "id": "l-abduzeedo-typography-rosetta-types-adapter-mono-nova-caps-butik",
+   "title": "Typography: Rosetta Type’s Adapter Mono, Nova Caps & Butik",
+   "url": "https://abduzeedo.com/typography-rosetta-types-adapter-mono-nova-caps-butik/",
+   "source": "abduzeedo",
+   "date": "2026-12-28T17:02:13.000Z"
+  },
+  {
+   "id": "l-abduzeedo-inside-here-journal-editorial-design-pentagram",
+   "title": "Inside the H.E.R.E. Journal Editorial Design by Pentagram",
+   "url": "https://abduzeedo.com/inside-here-journal-editorial-design-pentagram/",
+   "source": "abduzeedo",
+   "date": "2026-12-28T16:07:08.000Z"
+  },
+  {
+   "id": "l-abduzeedo-obama-presidential-center-civic-brand-identity-manual",
+   "title": "Obama Presidential Center: Civic Brand Identity by Manual",
+   "url": "https://abduzeedo.com/obama-presidential-center-civic-brand-identity-manual/",
+   "source": "abduzeedo",
+   "date": "2026-12-28T14:01:37.000Z"
   },
   {
    "id": "l-behance-kosmic-friends",
@@ -54,6 +129,13 @@ window.DT_FEED = {
    "date": "2026-12-28T07:30:06.000Z"
   },
   {
+   "id": "l-abduzeedo-hibrido-minimalist-studio-web-design-contra-studio",
+   "title": "Híbrido: Minimalist Studio Web Design by Contra Studio",
+   "url": "https://abduzeedo.com/hibrido-minimalist-studio-web-design-contra-studio/",
+   "source": "abduzeedo",
+   "date": "2026-12-28T04:01:57.000Z"
+  },
+  {
    "id": "l-minimal-systra-studios",
    "title": "Systra Studios",
    "url": "https://minimal.gallery/systra-studios/",
@@ -73,6 +155,13 @@ window.DT_FEED = {
    "url": "https://www.behance.net/gallery/255622347/four",
    "source": "behance",
    "date": "2026-12-28T03:30:05.000Z"
+  },
+  {
+   "id": "l-abduzeedo-cafe-linea-continuous-line-brand-identity-dutchscot",
+   "title": "Cafe Linea: Continuous-Line Brand Identity by DutchScot",
+   "url": "https://abduzeedo.com/cafe-linea-continuous-line-brand-identity-dutchscot/",
+   "source": "abduzeedo",
+   "date": "2026-12-28T01:01:20.000Z"
   },
   {
    "id": "l-awwwards-vonder",
