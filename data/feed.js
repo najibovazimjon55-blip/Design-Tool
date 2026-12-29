@@ -1,28 +1,49 @@
 window.DT_FEED = {
- "updated": "2026-12-29T10:22:38.676Z",
+ "updated": "2026-12-29T10:23:08.331Z",
  "status": {
   "minimal": {
    "ok": true,
-   "at": "2026-12-29T10:22:38.664Z"
+   "at": "2026-12-29T10:23:08.318Z"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-29T10:22:37.007Z"
+   "at": "2026-12-29T10:23:06.594Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-29T10:22:36.925Z"
+   "at": "2026-12-29T10:23:06.331Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-29T10:22:37.040Z"
+   "at": "2026-12-29T10:23:07.009Z"
   },
   "abduzeedo": {
+   "ok": false,
+   "at": "2026-12-29T10:22:36.962Z",
+   "error": "в ленте нет работ"
+  },
+  "siteinspire": {
    "ok": true,
-   "at": "2026-12-29T10:22:36.962Z"
+   "at": "2026-12-29T10:23:06.427Z"
+  },
+  "fwa": {
+   "ok": true,
+   "at": "2026-12-29T10:23:06.549Z"
+  },
+  "lapa": {
+   "ok": false,
+   "at": "",
+   "error": "ответ 403"
   }
  },
  "items": [
+  {
+   "id": "l-siteinspire-13736-present-future-architects",
+   "title": "Present Future Architects",
+   "url": "https://www.siteinspire.com/website/13736-present-future-architects",
+   "source": "siteinspire",
+   "date": "2026-12-29T10:00:00.000Z"
+  },
   {
    "id": "l-behance-illustrations-for-forbes-poland-2026",
    "title": "Illustrations for Forbes Poland 2026+",
@@ -52,6 +73,13 @@ window.DT_FEED = {
    "date": "2026-12-29T03:57:06.000Z"
   },
   {
+   "id": "l-siteinspire-13735-dirt-baby-radio",
+   "title": "Dirt Baby Radio",
+   "url": "https://www.siteinspire.com/website/13735-dirt-baby-radio",
+   "source": "siteinspire",
+   "date": "2026-12-29T02:00:00.000Z"
+  },
+  {
    "id": "l-behance-personal-2026",
    "title": "Personal 2026",
    "url": "https://www.behance.net/gallery/259938517/Personal-2026",
@@ -73,11 +101,25 @@ window.DT_FEED = {
    "date": "2026-12-29T00:00:00.000Z"
   },
   {
+   "id": "l-fwa-wasa",
+   "title": "WASA",
+   "url": "https://thefwa.com/w/wasa",
+   "source": "fwa",
+   "date": "2026-12-29T00:00:00.000Z"
+  },
+  {
    "id": "l-abduzeedo-racquet-magazine-editorial-design-lucas-dorado",
    "title": "Racquet Magazine: Editorial Design by Lucas Dorado",
    "url": "https://abduzeedo.com/racquet-magazine-editorial-design-lucas-dorado/",
    "source": "abduzeedo",
    "date": "2026-12-28T22:02:47.000Z"
+  },
+  {
+   "id": "l-siteinspire-13734-studio-hagen-hall",
+   "title": "Studio Hagen Hall",
+   "url": "https://www.siteinspire.com/website/13734-studio-hagen-hall",
+   "source": "siteinspire",
+   "date": "2026-12-28T22:00:00.000Z"
   },
   {
    "id": "l-behance-samsung-merch-i-brought-the-light",
@@ -92,6 +134,13 @@ window.DT_FEED = {
    "url": "https://abduzeedo.com/tekla-sustainable-luxury-packaging-design-goods/",
    "source": "abduzeedo",
    "date": "2026-12-28T19:01:18.000Z"
+  },
+  {
+   "id": "l-siteinspire-13733-clara-kirkpatrick",
+   "title": "Clara Kirkpatrick",
+   "url": "https://www.siteinspire.com/website/13733-clara-kirkpatrick",
+   "source": "siteinspire",
+   "date": "2026-12-28T18:00:00.000Z"
   },
   {
    "id": "l-abduzeedo-typography-rosetta-types-adapter-mono-nova-caps-butik",
@@ -115,6 +164,13 @@ window.DT_FEED = {
    "date": "2026-12-28T14:01:37.000Z"
   },
   {
+   "id": "l-siteinspire-13732-yinka-ilori",
+   "title": "Yinka Ilori",
+   "url": "https://www.siteinspire.com/website/13732-yinka-ilori",
+   "source": "siteinspire",
+   "date": "2026-12-28T14:00:00.000Z"
+  },
+  {
    "id": "l-behance-kosmic-friends",
    "title": "Kosmic friends",
    "url": "https://www.behance.net/gallery/260522017/Kosmic-friends",
@@ -127,6 +183,13 @@ window.DT_FEED = {
    "url": "https://onepagelove.com/lorenzo-dossi",
    "source": "onepagelove",
    "date": "2026-12-28T11:23:31.000Z"
+  },
+  {
+   "id": "l-siteinspire-13731-ligne",
+   "title": "Ligne",
+   "url": "https://www.siteinspire.com/website/13731-ligne",
+   "source": "siteinspire",
+   "date": "2026-12-28T10:00:00.000Z"
   },
   {
    "id": "l-behance-grace-green",
@@ -164,6 +227,13 @@ window.DT_FEED = {
    "date": "2026-12-28T03:30:05.000Z"
   },
   {
+   "id": "l-siteinspire-13730-irish-architecture-foundation",
+   "title": "Irish Architecture Foundation",
+   "url": "https://www.siteinspire.com/website/13730-irish-architecture-foundation",
+   "source": "siteinspire",
+   "date": "2026-12-28T02:00:00.000Z"
+  },
+  {
    "id": "l-abduzeedo-cafe-linea-continuous-line-brand-identity-dutchscot",
    "title": "Cafe Linea: Continuous-Line Brand Identity by DutchScot",
    "url": "https://abduzeedo.com/cafe-linea-continuous-line-brand-identity-dutchscot/",
@@ -175,6 +245,13 @@ window.DT_FEED = {
    "title": "VONDER",
    "url": "https://www.awwwards.com/sites/vonder",
    "source": "awwwards",
+   "date": "2026-12-28T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-aether-126",
+   "title": "AETHER-126",
+   "url": "https://thefwa.com/w/aether-126",
+   "source": "fwa",
    "date": "2026-12-28T00:00:00.000Z"
   },
   {
@@ -190,6 +267,13 @@ window.DT_FEED = {
    "url": "https://abduzeedo.com/editorial-design-daniel-lindhs-dali-fragrance-dsection/",
    "source": "abduzeedo",
    "date": "2026-12-27T22:01:17.000Z"
+  },
+  {
+   "id": "l-siteinspire-13729-a-space-beyond",
+   "title": "A Space Beyond",
+   "url": "https://www.siteinspire.com/website/13729-a-space-beyond",
+   "source": "siteinspire",
+   "date": "2026-12-27T22:00:00.000Z"
   },
   {
    "id": "l-behance-bonbonmot-confectionery-truffle-packaging-identity",
@@ -211,6 +295,13 @@ window.DT_FEED = {
    "url": "https://abduzeedo.com/artfad-awards-campaign-identity-hey-studio/",
    "source": "abduzeedo",
    "date": "2026-12-27T18:10:26.000Z"
+  },
+  {
+   "id": "l-siteinspire-13728-artem-morozov",
+   "title": "Artem Morozov",
+   "url": "https://www.siteinspire.com/website/13728-artem-morozov",
+   "source": "siteinspire",
+   "date": "2026-12-27T18:00:00.000Z"
   },
   {
    "id": "l-abduzeedo-spin-brand-identity-regular-practice-london",
@@ -255,6 +346,13 @@ window.DT_FEED = {
    "date": "2026-12-27T14:04:03.000Z"
   },
   {
+   "id": "l-siteinspire-13727-dda-architectes",
+   "title": "DDA Architectes",
+   "url": "https://www.siteinspire.com/website/13727-dda-architectes",
+   "source": "siteinspire",
+   "date": "2026-12-27T14:00:00.000Z"
+  },
+  {
    "id": "l-behance-punto",
    "title": "Punto",
    "url": "https://www.behance.net/gallery/260107161/Punto",
@@ -267,6 +365,13 @@ window.DT_FEED = {
    "url": "https://onepagelove.com/andika-dwi-saputra",
    "source": "onepagelove",
    "date": "2026-12-27T11:28:23.000Z"
+  },
+  {
+   "id": "l-siteinspire-13726-alicia-racovolis",
+   "title": "Alicia Racovolis",
+   "url": "https://www.siteinspire.com/website/13726-alicia-racovolis",
+   "source": "siteinspire",
+   "date": "2026-12-27T10:00:00.000Z"
   },
   {
    "id": "l-behance-x-men-vol2",
@@ -304,6 +409,13 @@ window.DT_FEED = {
    "date": "2026-12-27T03:30:07.000Z"
   },
   {
+   "id": "l-siteinspire-13725-nuevotokyo",
+   "title": "Nuevo.Tokyo",
+   "url": "https://www.siteinspire.com/website/13725-nuevotokyo",
+   "source": "siteinspire",
+   "date": "2026-12-27T02:00:00.000Z"
+  },
+  {
    "id": "l-abduzeedo-piropo-hot-sauce-expressive-packaging-design-oveja-remi",
    "title": "Piropo Hot Sauce: Expressive Packaging Design by Oveja & Remi",
    "url": "https://abduzeedo.com/piropo-hot-sauce-expressive-packaging-design-oveja-remi/",
@@ -332,11 +444,25 @@ window.DT_FEED = {
    "date": "2026-12-26T22:01:59.000Z"
   },
   {
+   "id": "l-siteinspire-13724-mosbys-files",
+   "title": "Mosby’s Files",
+   "url": "https://www.siteinspire.com/website/13724-mosbys-files",
+   "source": "siteinspire",
+   "date": "2026-12-26T22:00:00.000Z"
+  },
+  {
    "id": "l-abduzeedo-raws-racing-inspired-brand-identity-tunel-studio",
    "title": ".raw’s Racing-Inspired Brand Identity for Tunel Studio",
    "url": "https://abduzeedo.com/raws-racing-inspired-brand-identity-tunel-studio/",
    "source": "abduzeedo",
    "date": "2026-12-26T19:01:44.000Z"
+  },
+  {
+   "id": "l-siteinspire-13723-after-co",
+   "title": "After Co.",
+   "url": "https://www.siteinspire.com/website/13723-after-co",
+   "source": "siteinspire",
+   "date": "2026-12-26T18:00:00.000Z"
   },
   {
    "id": "l-abduzeedo-ford-mustang-gtd-motion-design-manvsmachine",
@@ -381,6 +507,13 @@ window.DT_FEED = {
    "date": "2026-12-26T14:01:18.000Z"
   },
   {
+   "id": "l-siteinspire-13722-kei",
+   "title": "KEI",
+   "url": "https://www.siteinspire.com/website/13722-kei",
+   "source": "siteinspire",
+   "date": "2026-12-26T14:00:00.000Z"
+  },
+  {
    "id": "l-onepagelove-dont-do-drugs-studio",
    "title": "Don’t Do Drugs Studio",
    "url": "https://onepagelove.com/dont-do-drugs-studio",
@@ -393,6 +526,13 @@ window.DT_FEED = {
    "url": "https://onepagelove.com/don",
    "source": "onepagelove",
    "date": "2026-12-26T11:52:27.000Z"
+  },
+  {
+   "id": "l-siteinspire-13721-choi-studio",
+   "title": "Choi Studio",
+   "url": "https://www.siteinspire.com/website/13721-choi-studio",
+   "source": "siteinspire",
+   "date": "2026-12-26T10:00:00.000Z"
   },
   {
    "id": "l-abduzeedo-walk-thoughts-brand-identity-biomaterial-maker-gob",
@@ -416,6 +556,13 @@ window.DT_FEED = {
    "date": "2026-12-26T03:57:49.000Z"
   },
   {
+   "id": "l-siteinspire-13720-motive",
+   "title": "Motive",
+   "url": "https://www.siteinspire.com/website/13720-motive",
+   "source": "siteinspire",
+   "date": "2026-12-26T02:00:00.000Z"
+  },
+  {
    "id": "l-abduzeedo-graphic-design-santo-crafts-google-photos-recap-2026",
    "title": "Graphic Design: Santo Crafts Google Photos Recap 2026",
    "url": "https://abduzeedo.com/graphic-design-santo-crafts-google-photos-recap-2026/",
@@ -430,11 +577,25 @@ window.DT_FEED = {
    "date": "2026-12-26T00:00:00.000Z"
   },
   {
+   "id": "l-fwa-romeo-ferraris-racing",
+   "title": "Romeo Ferraris Racing",
+   "url": "https://thefwa.com/w/romeo-ferraris-racing",
+   "source": "fwa",
+   "date": "2026-12-26T00:00:00.000Z"
+  },
+  {
    "id": "l-abduzeedo-terrane-bench-sculpted-bronze-industrial-design-brodie-neill",
    "title": "Terrane Bench: Sculpted Bronze Industrial Design by Brodie Neill",
    "url": "https://abduzeedo.com/terrane-bench-sculpted-bronze-industrial-design-brodie-neill/",
    "source": "abduzeedo",
    "date": "2026-12-25T22:01:08.000Z"
+  },
+  {
+   "id": "l-siteinspire-13719-forming-function",
+   "title": "Forming Function",
+   "url": "https://www.siteinspire.com/website/13719-forming-function",
+   "source": "siteinspire",
+   "date": "2026-12-25T22:00:00.000Z"
   },
   {
    "id": "l-abduzeedo-daechung-park-brand-identity-studio-fnt-seoul",
@@ -465,6 +626,13 @@ window.DT_FEED = {
    "date": "2026-12-25T19:01:20.000Z"
   },
   {
+   "id": "l-siteinspire-13718-as",
+   "title": "AS",
+   "url": "https://www.siteinspire.com/website/13718-as",
+   "source": "siteinspire",
+   "date": "2026-12-25T18:00:00.000Z"
+  },
+  {
    "id": "l-abduzeedo-masani-pizza-brand-identity-family-business",
    "title": "Masani Pizza Brand Identity Is a Family Business",
    "url": "https://abduzeedo.com/masani-pizza-brand-identity-family-business/",
@@ -477,6 +645,20 @@ window.DT_FEED = {
    "url": "https://abduzeedo.com/inside-evi-os-alien-philosophy-book-design/",
    "source": "abduzeedo",
    "date": "2026-12-25T14:01:24.000Z"
+  },
+  {
+   "id": "l-siteinspire-13717-netcraft-solutions",
+   "title": "Netcraft Solutions",
+   "url": "https://www.siteinspire.com/website/13717-netcraft-solutions",
+   "source": "siteinspire",
+   "date": "2026-12-25T14:00:00.000Z"
+  },
+  {
+   "id": "l-siteinspire-13716-longbow",
+   "title": "Longbow",
+   "url": "https://www.siteinspire.com/website/13716-longbow",
+   "source": "siteinspire",
+   "date": "2026-12-25T10:00:00.000Z"
   },
   {
    "id": "l-abduzeedo-graphic-design-uiwd-adapts-analogue-technical-sheet",
@@ -493,10 +675,24 @@ window.DT_FEED = {
    "date": "2026-12-25T03:57:01.000Z"
   },
   {
+   "id": "l-siteinspire-13715-ourness",
+   "title": "Ourness",
+   "url": "https://www.siteinspire.com/website/13715-ourness",
+   "source": "siteinspire",
+   "date": "2026-12-25T02:00:00.000Z"
+  },
+  {
    "id": "l-awwwards-oui-will-2",
    "title": "Oui Will",
    "url": "https://www.awwwards.com/sites/oui-will-2",
    "source": "awwwards",
+   "date": "2026-12-25T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-remix-lab-drive-the-sound",
+   "title": "REMIX LAB — Drive the Sound",
+   "url": "https://thefwa.com/w/remix-lab-drive-the-sound",
+   "source": "fwa",
    "date": "2026-12-25T00:00:00.000Z"
   },
   {
@@ -505,6 +701,13 @@ window.DT_FEED = {
    "url": "https://abduzeedo.com/nike-digital-design-system-scalable-uiux-craft-instrument/",
    "source": "abduzeedo",
    "date": "2026-12-24T22:03:41.000Z"
+  },
+  {
+   "id": "l-siteinspire-13714-united-carriers",
+   "title": "United Carriers",
+   "url": "https://www.siteinspire.com/website/13714-united-carriers",
+   "source": "siteinspire",
+   "date": "2026-12-24T22:00:00.000Z"
   },
   {
    "id": "l-abduzeedo-impossible-toronto-editorial-design-blok-design",
@@ -528,6 +731,13 @@ window.DT_FEED = {
    "date": "2026-12-24T19:01:27.000Z"
   },
   {
+   "id": "l-siteinspire-13713-xanvier-allison",
+   "title": "Xanvier Allison",
+   "url": "https://www.siteinspire.com/website/13713-xanvier-allison",
+   "source": "siteinspire",
+   "date": "2026-12-24T18:00:00.000Z"
+  },
+  {
    "id": "l-abduzeedo-sharp-type-unveils-mr-shrimp-typeface",
    "title": "Sharp Type Unveils the Mr. Shrimp Typeface",
    "url": "https://abduzeedo.com/sharp-type-unveils-mr-shrimp-typeface/",
@@ -542,11 +752,32 @@ window.DT_FEED = {
    "date": "2026-12-24T14:04:14.000Z"
   },
   {
+   "id": "l-siteinspire-13712-celine-ka-wing-lau",
+   "title": "Celine Ka Wing Lau",
+   "url": "https://www.siteinspire.com/website/13712-celine-ka-wing-lau",
+   "source": "siteinspire",
+   "date": "2026-12-24T14:00:00.000Z"
+  },
+  {
    "id": "l-onepagelove-aren",
    "title": "Aren",
    "url": "https://onepagelove.com/aren",
    "source": "onepagelove",
    "date": "2026-12-24T11:20:08.000Z"
+  },
+  {
+   "id": "l-siteinspire-13757-kepler-robyn-lynch",
+   "title": "Kepler + Robyn Lynch",
+   "url": "https://www.siteinspire.com/website/13757-kepler-robyn-lynch",
+   "source": "siteinspire",
+   "date": "2026-12-24T11:01:52.000Z"
+  },
+  {
+   "id": "l-siteinspire-13711-playfolly",
+   "title": "Playfolly",
+   "url": "https://www.siteinspire.com/website/13711-playfolly",
+   "source": "siteinspire",
+   "date": "2026-12-24T10:00:00.000Z"
   },
   {
    "id": "l-abduzeedo-book-design-tm-studio-crafts-intelligent-beauty-found",
@@ -577,6 +808,13 @@ window.DT_FEED = {
    "date": "2026-12-24T02:04:12.000Z"
   },
   {
+   "id": "l-siteinspire-13710-kai-tamaki",
+   "title": "Kai Tamaki",
+   "url": "https://www.siteinspire.com/website/13710-kai-tamaki",
+   "source": "siteinspire",
+   "date": "2026-12-24T02:00:00.000Z"
+  },
+  {
    "id": "l-awwwards-surya-aditya-2",
    "title": "Surya Aditya",
    "url": "https://www.awwwards.com/sites/surya-aditya-2",
@@ -591,11 +829,25 @@ window.DT_FEED = {
    "date": "2026-12-23T22:03:11.000Z"
   },
   {
+   "id": "l-siteinspire-13709-heaven",
+   "title": "Heaven",
+   "url": "https://www.siteinspire.com/website/13709-heaven",
+   "source": "siteinspire",
+   "date": "2026-12-23T22:00:00.000Z"
+  },
+  {
    "id": "l-behance-the-dreamy-travel",
    "title": "The dreamy travel",
    "url": "https://www.behance.net/gallery/260291675/The-dreamy-travel",
    "source": "behance",
    "date": "2026-12-23T18:30:05.000Z"
+  },
+  {
+   "id": "l-siteinspire-13708-art-mail-club",
+   "title": "Art Mail Club",
+   "url": "https://www.siteinspire.com/website/13708-art-mail-club",
+   "source": "siteinspire",
+   "date": "2026-12-23T18:00:00.000Z"
   },
   {
    "id": "l-abduzeedo-herd-wisconsin-brand-identity-turns-dots-cast",
@@ -619,11 +871,25 @@ window.DT_FEED = {
    "date": "2026-12-23T14:04:11.000Z"
   },
   {
+   "id": "l-siteinspire-13707-applied-archive-atelier",
+   "title": "Applied Archive Atelier",
+   "url": "https://www.siteinspire.com/website/13707-applied-archive-atelier",
+   "source": "siteinspire",
+   "date": "2026-12-23T14:00:00.000Z"
+  },
+  {
    "id": "l-onepagelove-no-limit",
    "title": "No Limit",
    "url": "https://onepagelove.com/no-limit",
    "source": "onepagelove",
    "date": "2026-12-23T11:18:23.000Z"
+  },
+  {
+   "id": "l-siteinspire-13706-clemence-guillemot",
+   "title": "Clémence Guillemot",
+   "url": "https://www.siteinspire.com/website/13706-clemence-guillemot",
+   "source": "siteinspire",
+   "date": "2026-12-23T10:00:00.000Z"
   },
   {
    "id": "l-abduzeedo-pov-budapest-kinetic-brand-identity-cmsupply",
@@ -647,10 +913,24 @@ window.DT_FEED = {
    "date": "2026-12-23T03:57:08.000Z"
   },
   {
+   "id": "l-siteinspire-13705-nick-fouquet",
+   "title": "Nick Fouquet",
+   "url": "https://www.siteinspire.com/website/13705-nick-fouquet",
+   "source": "siteinspire",
+   "date": "2026-12-23T02:00:00.000Z"
+  },
+  {
    "id": "l-awwwards-the-aviator",
    "title": "The Aviator",
    "url": "https://www.awwwards.com/sites/the-aviator",
    "source": "awwwards",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-unlabeled",
+   "title": "Unlabeled",
+   "url": "https://thefwa.com/w/unlabeled",
+   "source": "fwa",
    "date": "2026-12-23T00:00:00.000Z"
   },
   {
@@ -661,11 +941,25 @@ window.DT_FEED = {
    "date": "2026-12-22T22:03:15.000Z"
   },
   {
+   "id": "l-siteinspire-13704-developments",
+   "title": "Developments",
+   "url": "https://www.siteinspire.com/website/13704-developments",
+   "source": "siteinspire",
+   "date": "2026-12-22T22:00:00.000Z"
+  },
+  {
    "id": "l-behance-olympics-winter-games-2026",
    "title": "Olympics Winter Games 2026",
    "url": "https://www.behance.net/gallery/256375491/Olympics-Winter-Games-2026",
    "source": "behance",
    "date": "2026-12-22T19:30:06.000Z"
+  },
+  {
+   "id": "l-siteinspire-13703-tage-gallery",
+   "title": "TAGE Gallery",
+   "url": "https://www.siteinspire.com/website/13703-tage-gallery",
+   "source": "siteinspire",
+   "date": "2026-12-22T18:00:00.000Z"
   },
   {
    "id": "l-abduzeedo-packaging-luso-brand-identity-bulletproof",
@@ -694,6 +988,13 @@ window.DT_FEED = {
    "url": "https://abduzeedo.com/book-design-point-reference-studios-sign/",
    "source": "abduzeedo",
    "date": "2026-12-22T14:05:18.000Z"
+  },
+  {
+   "id": "l-siteinspire-13702-studies-in-counting",
+   "title": "Studies in Counting",
+   "url": "https://www.siteinspire.com/website/13702-studies-in-counting",
+   "source": "siteinspire",
+   "date": "2026-12-22T14:00:00.000Z"
   },
   {
    "id": "l-behance-artus-hotel-atelier-galerie-caf",
@@ -735,6 +1036,13 @@ window.DT_FEED = {
    "title": "Loopsii",
    "url": "https://www.awwwards.com/sites/loopsii",
    "source": "awwwards",
+   "date": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-2026-zip",
+   "title": "2026.zip",
+   "url": "https://thefwa.com/w/2026-zip",
+   "source": "fwa",
    "date": "2026-12-22T00:00:00.000Z"
   },
   {
@@ -871,6 +1179,13 @@ window.DT_FEED = {
    "date": "2026-12-20T00:00:00.000Z"
   },
   {
+   "id": "l-fwa-d-lab",
+   "title": "D-LAB",
+   "url": "https://thefwa.com/w/d-lab",
+   "source": "fwa",
+   "date": "2026-12-20T00:00:00.000Z"
+  },
+  {
    "id": "l-behance-the-modern-nomads-for-sicky-magazine",
    "title": "THE MODERN NOMADS for Sicky Magazine",
    "url": "https://www.behance.net/gallery/260195143/THE-MODERN-NOMADS-for-Sicky-Magazine",
@@ -911,6 +1226,13 @@ window.DT_FEED = {
    "url": "https://abduzeedo.com/stpi-print-inspired-brand-identity-practice-theory/",
    "source": "abduzeedo",
    "date": "2026-12-19T19:01:32.000Z"
+  },
+  {
+   "id": "l-siteinspire-13701-superlogical",
+   "title": "Superlogical",
+   "url": "https://www.siteinspire.com/website/13701-superlogical",
+   "source": "siteinspire",
+   "date": "2026-12-19T18:00:00.000Z"
   },
   {
    "id": "l-behance-butterfree-digital-illustration",
@@ -1109,6 +1431,13 @@ window.DT_FEED = {
    "date": "2026-12-18T00:00:00.000Z"
   },
   {
+   "id": "l-fwa-bstd-agency-s-22nd-anniversary",
+   "title": "BSTD Agency’s 22nd Anniversary",
+   "url": "https://thefwa.com/w/bstd-agency-s-22nd-anniversary",
+   "source": "fwa",
+   "date": "2026-12-18T00:00:00.000Z"
+  },
+  {
    "id": "l-abduzeedo-candela-office-architectural-studio-web-design",
    "title": "Candela Office: Architectural Studio Web Design",
    "url": "https://abduzeedo.com/candela-office-architectural-studio-web-design/",
@@ -1128,6 +1457,13 @@ window.DT_FEED = {
    "url": "https://abduzeedo.com/duo-kitchen-playful-packaging-design-aupe-design/",
    "source": "abduzeedo",
    "date": "2026-12-17T19:01:21.000Z"
+  },
+  {
+   "id": "l-siteinspire-13700-pale-hall",
+   "title": "Palé Hall",
+   "url": "https://www.siteinspire.com/website/13700-pale-hall",
+   "source": "siteinspire",
+   "date": "2026-12-17T18:00:00.000Z"
   },
   {
    "id": "l-behance-one-year-of-illustration-2026",
@@ -1197,6 +1533,13 @@ window.DT_FEED = {
    "title": "Quynh Folio",
    "url": "https://www.awwwards.com/sites/quynh-folio",
    "source": "awwwards",
+   "date": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-after-us",
+   "title": "After Us",
+   "url": "https://thefwa.com/w/after-us",
+   "source": "fwa",
    "date": "2026-12-17T00:00:00.000Z"
   },
   {
@@ -1298,6 +1641,13 @@ window.DT_FEED = {
    "date": "2026-12-16T00:00:00.000Z"
   },
   {
+   "id": "l-fwa-nk-awards-built-by-us",
+   "title": "/nk.awards: Built by us.",
+   "url": "https://thefwa.com/w/nk-awards-built-by-us",
+   "source": "fwa",
+   "date": "2026-12-16T00:00:00.000Z"
+  },
+  {
    "id": "l-abduzeedo-outsidein-12-part-grid-graphic-design-studio-loutsis",
    "title": "OUTSIDE/IN: 12-Part Grid Graphic Design by Studio Loutsis",
    "url": "https://abduzeedo.com/outsidein-12-part-grid-graphic-design-studio-loutsis/",
@@ -1354,10 +1704,24 @@ window.DT_FEED = {
    "date": "2026-12-14T00:00:00.000Z"
   },
   {
+   "id": "l-fwa-the-spark",
+   "title": "The Spark",
+   "url": "https://thefwa.com/w/the-spark",
+   "source": "fwa",
+   "date": "2026-12-14T00:00:00.000Z"
+  },
+  {
    "id": "l-awwwards-fine-acts",
    "title": "Fine Acts",
    "url": "https://www.awwwards.com/sites/fine-acts",
    "source": "awwwards",
+   "date": "2026-12-13T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-snowchamps",
+   "title": "SnowChamps",
+   "url": "https://thefwa.com/w/snowchamps",
+   "source": "fwa",
    "date": "2026-12-13T00:00:00.000Z"
   },
   {
@@ -1368,11 +1732,74 @@ window.DT_FEED = {
    "date": "2026-12-12T00:00:00.000Z"
   },
   {
+   "id": "l-fwa-continuance",
+   "title": "Continuance",
+   "url": "https://thefwa.com/w/continuance",
+   "source": "fwa",
+   "date": "2026-12-12T00:00:00.000Z"
+  },
+  {
+   "id": "l-siteinspire-13697-alma-cecilia-suarez",
+   "title": "Alma Cecilia Suarez",
+   "url": "https://www.siteinspire.com/website/13697-alma-cecilia-suarez",
+   "source": "siteinspire",
+   "date": "2026-12-11T10:45:00.000Z"
+  },
+  {
+   "id": "l-siteinspire-13694-lost-memories",
+   "title": "Lost Memories",
+   "url": "https://www.siteinspire.com/website/13694-lost-memories",
+   "source": "siteinspire",
+   "date": "2026-12-11T09:30:00.000Z"
+  },
+  {
    "id": "l-awwwards-yehor-herasymenko-26",
    "title": "Yehor Herasymenko '26",
    "url": "https://www.awwwards.com/sites/yehor-herasymenko-26",
    "source": "awwwards",
    "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-cartier-into-the-wild",
+   "title": "Cartier - Into the Wild",
+   "url": "https://thefwa.com/w/cartier-into-the-wild",
+   "source": "fwa",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "id": "l-siteinspire-13698-mercati-culturali-pordenone",
+   "title": "Mercati Culturali Pordenone",
+   "url": "https://www.siteinspire.com/website/13698-mercati-culturali-pordenone",
+   "source": "siteinspire",
+   "date": "2026-12-10T14:30:00.000Z"
+  },
+  {
+   "id": "l-siteinspire-13693-eunjeong-yoo",
+   "title": "Eunjeong Yoo",
+   "url": "https://www.siteinspire.com/website/13693-eunjeong-yoo",
+   "source": "siteinspire",
+   "date": "2026-12-10T13:15:00.000Z"
+  },
+  {
+   "id": "l-siteinspire-13695-bard-architecture",
+   "title": "Bard Architecture",
+   "url": "https://www.siteinspire.com/website/13695-bard-architecture",
+   "source": "siteinspire",
+   "date": "2026-12-10T12:00:00.000Z"
+  },
+  {
+   "id": "l-siteinspire-13699-dylan-blaty",
+   "title": "Dylan Blaty",
+   "url": "https://www.siteinspire.com/website/13699-dylan-blaty",
+   "source": "siteinspire",
+   "date": "2026-12-10T10:45:00.000Z"
+  },
+  {
+   "id": "l-siteinspire-13692-dazed-100-mena",
+   "title": "Dazed 100 MENA",
+   "url": "https://www.siteinspire.com/website/13692-dazed-100-mena",
+   "source": "siteinspire",
+   "date": "2026-12-10T09:30:00.000Z"
   },
   {
    "id": "l-awwwards-monument",
@@ -1382,10 +1809,45 @@ window.DT_FEED = {
    "date": "2026-12-10T00:00:00.000Z"
   },
   {
+   "id": "l-fwa-the-manor",
+   "title": "The Manor",
+   "url": "https://thefwa.com/w/the-manor",
+   "source": "fwa",
+   "date": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "id": "l-siteinspire-13696-byob",
+   "title": "B.Y.O.B.",
+   "url": "https://www.siteinspire.com/website/13696-byob",
+   "source": "siteinspire",
+   "date": "2026-12-09T14:30:00.000Z"
+  },
+  {
+   "id": "l-siteinspire-13691-fellowship",
+   "title": "Fellowship",
+   "url": "https://www.siteinspire.com/website/13691-fellowship",
+   "source": "siteinspire",
+   "date": "2026-12-09T13:15:00.000Z"
+  },
+  {
+   "id": "l-siteinspire-13689-hot-lunch",
+   "title": "Hot Lunch",
+   "url": "https://www.siteinspire.com/website/13689-hot-lunch",
+   "source": "siteinspire",
+   "date": "2026-12-09T12:04:00.000Z"
+  },
+  {
    "id": "l-awwwards-griflan-labs",
    "title": "Griflan Labs",
    "url": "https://www.awwwards.com/sites/griflan-labs",
    "source": "awwwards",
+   "date": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-neue-academy",
+   "title": "Neue Academy™",
+   "url": "https://thefwa.com/w/neue-academy",
+   "source": "fwa",
    "date": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -1410,6 +1872,13 @@ window.DT_FEED = {
    "date": "2026-12-06T00:00:00.000Z"
   },
   {
+   "id": "l-fwa-disc",
+   "title": "DISC™",
+   "url": "https://thefwa.com/w/disc",
+   "source": "fwa",
+   "date": "2026-12-06T00:00:00.000Z"
+  },
+  {
    "id": "l-awwwards-pda-architecture",
    "title": "PDA Architecture",
    "url": "https://www.awwwards.com/sites/pda-architecture",
@@ -1431,10 +1900,24 @@ window.DT_FEED = {
    "date": "2026-12-03T00:00:00.000Z"
   },
   {
+   "id": "l-fwa-katia-smet-portfolio",
+   "title": "Katia Smet • Portfolio",
+   "url": "https://thefwa.com/w/katia-smet-portfolio",
+   "source": "fwa",
+   "date": "2026-12-03T00:00:00.000Z"
+  },
+  {
    "id": "l-awwwards-casa-momo",
    "title": "Casa Momo",
    "url": "https://www.awwwards.com/sites/casa-momo",
    "source": "awwwards",
+   "date": "2026-12-02T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-unhued",
+   "title": "Unhued",
+   "url": "https://thefwa.com/w/unhued",
+   "source": "fwa",
    "date": "2026-12-02T00:00:00.000Z"
   },
   {
@@ -1466,11 +1949,25 @@ window.DT_FEED = {
    "date": "2026-11-28T00:00:00.000Z"
   },
   {
+   "id": "l-fwa-at-o-portfolio-website",
+   "title": "Đạt Đỗ — Portfolio Website",
+   "url": "https://thefwa.com/w/at-o-portfolio-website",
+   "source": "fwa",
+   "date": "2026-11-27T00:00:00.000Z"
+  },
+  {
    "id": "l-awwwards-pragen-hatlen",
    "title": "Prägen Hätlen",
    "url": "https://www.awwwards.com/sites/pragen-hatlen",
    "source": "awwwards",
    "date": "2026-11-27T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-2xa-studio",
+   "title": "2xA Studio",
+   "url": "https://thefwa.com/w/2xa-studio",
+   "source": "fwa",
+   "date": "2026-11-26T00:00:00.000Z"
   },
   {
    "id": "l-awwwards-huxley-saga",
@@ -1480,11 +1977,137 @@ window.DT_FEED = {
    "date": "2026-11-26T00:00:00.000Z"
   },
   {
+   "id": "l-fwa-humo",
+   "title": "HUMO",
+   "url": "https://thefwa.com/w/humo",
+   "source": "fwa",
+   "date": "2026-11-25T00:00:00.000Z"
+  },
+  {
    "id": "l-awwwards-polpharma-biologics",
    "title": "Polpharma Biologics",
    "url": "https://www.awwwards.com/sites/polpharma-biologics",
    "source": "awwwards",
    "date": "2026-11-25T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-the-last-reviews",
+   "title": "The Last Reviews",
+   "url": "https://thefwa.com/w/the-last-reviews",
+   "source": "fwa",
+   "date": "2026-11-24T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-a-day-seasons-of-youth",
+   "title": "A DAY — Seasons of Youth",
+   "url": "https://thefwa.com/w/a-day-seasons-of-youth",
+   "source": "fwa",
+   "date": "2026-11-23T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-michael-bay-studio",
+   "title": "Michael Bay Studio",
+   "url": "https://thefwa.com/w/michael-bay-studio",
+   "source": "fwa",
+   "date": "2026-11-22T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-your-perfect-partner",
+   "title": "Your Perfect Partner",
+   "url": "https://thefwa.com/w/your-perfect-partner",
+   "source": "fwa",
+   "date": "2026-11-17T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-incredible-space",
+   "title": "Incredible Space",
+   "url": "https://thefwa.com/w/incredible-space",
+   "source": "fwa",
+   "date": "2026-11-14T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-route-66-centenniel",
+   "title": "Route 66 - Centennial",
+   "url": "https://thefwa.com/w/route-66-centenniel",
+   "source": "fwa",
+   "date": "2026-11-13T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-dominik-fojcik-portfolio",
+   "title": "DOMINIK FOJCIK — PORTFOLIO",
+   "url": "https://thefwa.com/w/dominik-fojcik-portfolio",
+   "source": "fwa",
+   "date": "2026-11-12T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-orchestrated",
+   "title": "Orchestrated",
+   "url": "https://thefwa.com/w/orchestrated",
+   "source": "fwa",
+   "date": "2026-11-11T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-animatronic-rehearsal",
+   "title": "Animatronic Rehearsal",
+   "url": "https://thefwa.com/w/animatronic-rehearsal",
+   "source": "fwa",
+   "date": "2026-11-10T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-design-quiz",
+   "title": "Design Quiz",
+   "url": "https://thefwa.com/w/design-quiz",
+   "source": "fwa",
+   "date": "2026-11-09T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-nebulofi",
+   "title": "NebuLoFi",
+   "url": "https://thefwa.com/w/nebulofi",
+   "source": "fwa",
+   "date": "2026-11-08T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-justin-jefferson",
+   "title": "Justin Jefferson",
+   "url": "https://thefwa.com/w/justin-jefferson",
+   "source": "fwa",
+   "date": "2026-11-07T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-orvae",
+   "title": "ORVAE",
+   "url": "https://thefwa.com/w/orvae",
+   "source": "fwa",
+   "date": "2026-11-06T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-garuda-2026-the-locker-room",
+   "title": "Garuda 2026: The Locker Room",
+   "url": "https://thefwa.com/w/garuda-2026-the-locker-room",
+   "source": "fwa",
+   "date": "2026-11-05T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-adrien-quechon-2026-website",
+   "title": "Adrien Quéchon 2026 Website",
+   "url": "https://thefwa.com/w/adrien-quechon-2026-website",
+   "source": "fwa",
+   "date": "2026-11-04T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-oh-la-la-ride",
+   "title": "Oh là là Ride",
+   "url": "https://thefwa.com/w/oh-la-la-ride",
+   "source": "fwa",
+   "date": "2026-11-02T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-the-aviator",
+   "title": "The Aviator",
+   "url": "https://thefwa.com/w/the-aviator",
+   "source": "fwa",
+   "date": "2026-10-31T00:00:00.000Z"
   }
  ]
 };
