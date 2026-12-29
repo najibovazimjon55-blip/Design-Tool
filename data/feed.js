@@ -1,28 +1,35 @@
 window.DT_FEED = {
- "updated": "2026-12-29T08:21:51.065Z",
+ "updated": "2026-12-29T10:22:38.676Z",
  "status": {
   "minimal": {
    "ok": true,
-   "at": "2026-12-29T08:21:51.052Z"
+   "at": "2026-12-29T10:22:38.664Z"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-29T08:21:48.932Z"
+   "at": "2026-12-29T10:22:37.007Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-29T08:21:48.515Z"
+   "at": "2026-12-29T10:22:36.925Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-29T08:21:48.659Z"
+   "at": "2026-12-29T10:22:37.040Z"
   },
   "abduzeedo": {
    "ok": true,
-   "at": "2026-12-29T08:21:48.613Z"
+   "at": "2026-12-29T10:22:36.962Z"
   }
  },
  "items": [
+  {
+   "id": "l-behance-illustrations-for-forbes-poland-2026",
+   "title": "Illustrations for Forbes Poland 2026+",
+   "url": "https://www.behance.net/gallery/260596245/Illustrations-for-Forbes-Poland-2026",
+   "source": "behance",
+   "date": "2026-12-29T09:30:05.000Z"
+  },
   {
    "id": "l-behance-the-ever-glorious",
    "title": "The Ever Glorious",
