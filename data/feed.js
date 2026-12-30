@@ -1,21 +1,22 @@
 window.DT_FEED = {
- "updated": "2026-12-30T07:55:25.078Z",
+ "updated": "2026-12-30T23:33:58.309Z",
  "status": {
   "minimal": {
-   "ok": true,
-   "at": "2026-12-30T07:55:24.962Z"
+   "ok": false,
+   "at": "2026-12-30T07:55:24.962Z",
+   "error": "ответ 415"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-30T07:55:23.637Z"
+   "at": "2026-12-30T23:33:57.544Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-30T07:55:23.380Z"
+   "at": "2026-12-30T23:33:57.466Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-30T07:55:23.933Z"
+   "at": "2026-12-30T23:33:57.616Z"
   },
   "abduzeedo": {
    "ok": false,
@@ -24,11 +25,11 @@ window.DT_FEED = {
   },
   "siteinspire": {
    "ok": true,
-   "at": "2026-12-30T07:55:23.395Z"
+   "at": "2026-12-30T23:33:57.629Z"
   },
   "fwa": {
    "ok": true,
-   "at": "2026-12-30T07:55:23.561Z"
+   "at": "2026-12-30T23:33:57.579Z"
   },
   "lapa": {
    "ok": false,
@@ -37,6 +38,62 @@ window.DT_FEED = {
   }
  },
  "items": [
+  {
+   "id": "l-behance-collaborate-with-kamianger",
+   "title": "Collaborate with Kamianger",
+   "url": "https://www.behance.net/gallery/260334957/Collaborate-with-Kamianger",
+   "source": "behance",
+   "date": "2026-12-30T22:00:07.000Z"
+  },
+  {
+   "id": "l-siteinspire-13744-home-of-ambrose",
+   "title": "Home of Ambrose",
+   "url": "https://www.siteinspire.com/website/13744-home-of-ambrose",
+   "source": "siteinspire",
+   "date": "2026-12-30T22:00:00.000Z"
+  },
+  {
+   "id": "l-siteinspire-13743-saatu",
+   "title": "SAATU",
+   "url": "https://www.siteinspire.com/website/13743-saatu",
+   "source": "siteinspire",
+   "date": "2026-12-30T18:00:00.000Z"
+  },
+  {
+   "id": "l-behance--white-foods-visual-identity-and-packaging",
+   "title": "??? WHITE FOODS VISUAL IDENTITY AND PACKAGING",
+   "url": "https://www.behance.net/gallery/260504589/-WHITE-FOODS-VISUAL-IDENTITY-AND-PACKAGING",
+   "source": "behance",
+   "date": "2026-12-30T17:33:16.000Z"
+  },
+  {
+   "id": "l-siteinspire-13742-radian",
+   "title": "Radian",
+   "url": "https://www.siteinspire.com/website/13742-radian",
+   "source": "siteinspire",
+   "date": "2026-12-30T14:00:00.000Z"
+  },
+  {
+   "id": "l-onepagelove-louielouie",
+   "title": "LouieLouie",
+   "url": "https://onepagelove.com/louielouie",
+   "source": "onepagelove",
+   "date": "2026-12-30T11:40:03.000Z"
+  },
+  {
+   "id": "l-siteinspire-13741-office-parkscheerbarth",
+   "title": "Office ParkScheerbarth",
+   "url": "https://www.siteinspire.com/website/13741-office-parkscheerbarth",
+   "source": "siteinspire",
+   "date": "2026-12-30T10:00:00.000Z"
+  },
+  {
+   "id": "l-behance-do-you-play-tennis",
+   "title": "Do You Play tennis?",
+   "url": "https://www.behance.net/gallery/259957003/Do-You-Play-tennis",
+   "source": "behance",
+   "date": "2026-12-30T09:30:05.000Z"
+  },
   {
    "id": "l-behance-countryside-28-late-december-2-29",
    "title": "Countryside ( Late December 2 )",
@@ -71,6 +128,20 @@ window.DT_FEED = {
    "url": "https://www.behance.net/gallery/260500387/BrawlStars-Fan-art-03-by-huangding",
    "source": "behance",
    "date": "2026-12-30T01:30:08.000Z"
+  },
+  {
+   "id": "l-awwwards-pyzhevsky",
+   "title": "Pyzhevsky",
+   "url": "https://www.awwwards.com/sites/pyzhevsky",
+   "source": "awwwards",
+   "date": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-xmath-tree",
+   "title": "Xmath Tree",
+   "url": "https://thefwa.com/w/xmath-tree",
+   "source": "fwa",
+   "date": "2026-12-30T00:00:00.000Z"
   },
   {
    "id": "l-siteinspire-13739-amy-charlton",
