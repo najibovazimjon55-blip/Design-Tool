@@ -1,33 +1,34 @@
 window.DT_FEED = {
- "updated": "2026-12-29T20:48:08.222Z",
+ "updated": "2026-12-30T07:55:25.078Z",
  "status": {
   "minimal": {
    "ok": true,
-   "at": "2026-12-29T20:48:08.201Z"
+   "at": "2026-12-30T07:55:24.962Z"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-29T20:48:06.954Z"
+   "at": "2026-12-30T07:55:23.637Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-29T20:48:06.835Z"
+   "at": "2026-12-30T07:55:23.380Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-29T20:48:07.008Z"
+   "at": "2026-12-30T07:55:23.933Z"
   },
   "abduzeedo": {
-   "ok": true,
-   "at": "2026-12-29T20:48:07.006Z"
+   "ok": false,
+   "at": "2026-12-29T20:48:07.006Z",
+   "error": "в ленте нет работ"
   },
   "siteinspire": {
    "ok": true,
-   "at": "2026-12-29T20:48:06.721Z"
+   "at": "2026-12-30T07:55:23.395Z"
   },
   "fwa": {
    "ok": true,
-   "at": "2026-12-29T20:48:06.935Z"
+   "at": "2026-12-30T07:55:23.561Z"
   },
   "lapa": {
    "ok": false,
@@ -36,6 +37,55 @@ window.DT_FEED = {
   }
  },
  "items": [
+  {
+   "id": "l-behance-countryside-28-late-december-2-29",
+   "title": "Countryside ( Late December 2 )",
+   "url": "https://www.behance.net/gallery/260483385/Countryside-%28-Late-December-2-%29",
+   "source": "behance",
+   "date": "2026-12-30T05:30:06.000Z"
+  },
+  {
+   "id": "l-minimal-christopher-gillespie",
+   "title": "Christopher Gillespie",
+   "url": "https://minimal.gallery/christopher-gillespie/",
+   "source": "minimal",
+   "date": "2026-12-30T03:58:09.000Z"
+  },
+  {
+   "id": "l-minimal-permanent-maybe",
+   "title": "permanent (maybe)",
+   "url": "https://minimal.gallery/permanent-maybe/",
+   "source": "minimal",
+   "date": "2026-12-30T03:57:43.000Z"
+  },
+  {
+   "id": "l-siteinspire-13740-kouba-no-saiten-2023",
+   "title": "Kouba no Saiten 2023",
+   "url": "https://www.siteinspire.com/website/13740-kouba-no-saiten-2023",
+   "source": "siteinspire",
+   "date": "2026-12-30T02:00:00.000Z"
+  },
+  {
+   "id": "l-behance-brawlstars-fan-art-03-by-huangding",
+   "title": "BrawlStars Fan art | ??????[03]. by ??huangding",
+   "url": "https://www.behance.net/gallery/260500387/BrawlStars-Fan-art-03-by-huangding",
+   "source": "behance",
+   "date": "2026-12-30T01:30:08.000Z"
+  },
+  {
+   "id": "l-siteinspire-13739-amy-charlton",
+   "title": "Amy Charlton",
+   "url": "https://www.siteinspire.com/website/13739-amy-charlton",
+   "source": "siteinspire",
+   "date": "2026-12-29T22:00:00.000Z"
+  },
+  {
+   "id": "l-behance-visual-identity-system-for-spe-",
+   "title": "Visual Identity System for SPe ????",
+   "url": "https://www.behance.net/gallery/260257171/Visual-Identity-System-for-SPe-",
+   "source": "behance",
+   "date": "2026-12-29T21:30:04.000Z"
+  },
   {
    "id": "l-abduzeedo-heartland-book-design-mother-design",
    "title": "Heartland Book Design by Mother Design",
@@ -2177,13 +2227,6 @@ window.DT_FEED = {
    "url": "https://thefwa.com/w/oh-la-la-ride",
    "source": "fwa",
    "date": "2026-11-02T00:00:00.000Z"
-  },
-  {
-   "id": "l-fwa-the-aviator",
-   "title": "The Aviator",
-   "url": "https://thefwa.com/w/the-aviator",
-   "source": "fwa",
-   "date": "2026-10-31T00:00:00.000Z"
   }
  ]
 };
