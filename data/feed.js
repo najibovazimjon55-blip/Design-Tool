@@ -1,33 +1,33 @@
 window.DT_FEED = {
- "updated": "2026-12-31T07:58:06.080Z",
+ "updated": "2026-12-31T20:33:35.814Z",
  "status": {
   "minimal": {
    "ok": true,
-   "at": "2026-12-31T07:58:06.062Z"
+   "at": "2026-12-31T20:33:35.796Z"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-31T07:58:04.774Z"
+   "at": "2026-12-31T20:33:34.129Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-31T07:58:04.342Z"
+   "at": "2026-12-31T20:33:34.054Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-31T07:58:04.552Z"
+   "at": "2026-12-31T20:33:34.232Z"
   },
   "abduzeedo": {
    "ok": true,
-   "at": "2026-12-31T07:58:04.501Z"
+   "at": "2026-12-31T20:33:34.157Z"
   },
   "siteinspire": {
    "ok": true,
-   "at": "2026-12-31T07:58:04.349Z"
+   "at": "2026-12-31T20:33:34.025Z"
   },
   "fwa": {
    "ok": true,
-   "at": "2026-12-31T07:58:04.554Z"
+   "at": "2026-12-31T20:33:34.321Z"
   },
   "lapa": {
    "ok": false,
@@ -36,6 +36,125 @@ window.DT_FEED = {
   }
  },
  "items": [
+  {
+   "id": "l-behance-illustration-collection-no18",
+   "title": "Illustration Collection No.18",
+   "url": "https://www.behance.net/gallery/260108097/Illustration-Collection-No18",
+   "source": "behance",
+   "date": "2026-12-31T20:30:06.000Z"
+  },
+  {
+   "id": "l-siteinspire-13785-big-thief-archive",
+   "title": "Big Thief Archive",
+   "url": "https://www.siteinspire.com/website/13785-big-thief-archive",
+   "source": "siteinspire",
+   "date": "2026-12-31T19:07:24.000Z"
+  },
+  {
+   "id": "l-siteinspire-13786-katagami",
+   "title": "Katagami",
+   "url": "https://www.siteinspire.com/website/13786-katagami",
+   "source": "siteinspire",
+   "date": "2026-12-31T19:07:23.000Z"
+  },
+  {
+   "id": "l-siteinspire-12241-typelist",
+   "title": "TypeList",
+   "url": "https://www.siteinspire.com/website/12241-typelist",
+   "source": "siteinspire",
+   "date": "2026-12-31T19:07:23.000Z"
+  },
+  {
+   "id": "l-siteinspire-13787-ohlman-consorti",
+   "title": "Ohlman Consorti",
+   "url": "https://www.siteinspire.com/website/13787-ohlman-consorti",
+   "source": "siteinspire",
+   "date": "2026-12-31T19:07:23.000Z"
+  },
+  {
+   "id": "l-siteinspire-13788-ortner-etc",
+   "title": "Ortner etc.",
+   "url": "https://www.siteinspire.com/website/13788-ortner-etc",
+   "source": "siteinspire",
+   "date": "2026-12-31T19:07:23.000Z"
+  },
+  {
+   "id": "l-siteinspire-13789-oracle-shelf",
+   "title": "Oracle Shelf",
+   "url": "https://www.siteinspire.com/website/13789-oracle-shelf",
+   "source": "siteinspire",
+   "date": "2026-12-31T19:07:22.000Z"
+  },
+  {
+   "id": "l-siteinspire-13790-loupeback",
+   "title": "Loupeback",
+   "url": "https://www.siteinspire.com/website/13790-loupeback",
+   "source": "siteinspire",
+   "date": "2026-12-31T19:07:22.000Z"
+  },
+  {
+   "id": "l-siteinspire-13791-scrollcapture",
+   "title": "ScrollCapture",
+   "url": "https://www.siteinspire.com/website/13791-scrollcapture",
+   "source": "siteinspire",
+   "date": "2026-12-31T19:07:22.000Z"
+  },
+  {
+   "id": "l-abduzeedo-typography-ellen-jonssons-rogue-sans-serif-alt-picaro",
+   "title": "Typography: Ellen Jonsson’s Rogue Sans Serif ALT Picaro",
+   "url": "https://abduzeedo.com/typography-ellen-jonssons-rogue-sans-serif-alt-picaro/",
+   "source": "abduzeedo",
+   "date": "2026-12-31T19:02:43.000Z"
+  },
+  {
+   "id": "l-siteinspire-13748-la-puce-a-loreille",
+   "title": "La puce à l’oreille",
+   "url": "https://www.siteinspire.com/website/13748-la-puce-a-loreille",
+   "source": "siteinspire",
+   "date": "2026-12-31T18:00:00.000Z"
+  },
+  {
+   "id": "l-siteinspire-8672-lundqvist-and-dallyn",
+   "title": "Lundqvist & Dallyn",
+   "url": "https://www.siteinspire.com/website/8672-lundqvist-and-dallyn",
+   "source": "siteinspire",
+   "date": "2026-12-31T17:12:32.000Z"
+  },
+  {
+   "id": "l-behance-emondo-branding-packaging",
+   "title": "Emondo BRANDING & PACKAGING",
+   "url": "https://www.behance.net/gallery/260720413/Emondo-BRANDING-PACKAGING",
+   "source": "behance",
+   "date": "2026-12-31T16:30:07.000Z"
+  },
+  {
+   "id": "l-abduzeedo-branding-tom-finland-foundation-identity-porto-rocha",
+   "title": "Branding: Tom of Finland Foundation Identity by Porto Rocha",
+   "url": "https://abduzeedo.com/branding-tom-finland-foundation-identity-porto-rocha/",
+   "source": "abduzeedo",
+   "date": "2026-12-31T16:07:47.000Z"
+  },
+  {
+   "id": "l-abduzeedo-workday-human-centric-brand-identity-koto",
+   "title": "Workday: Human-Centric Brand Identity by Koto",
+   "url": "https://abduzeedo.com/workday-human-centric-brand-identity-koto/",
+   "source": "abduzeedo",
+   "date": "2026-12-31T14:04:28.000Z"
+  },
+  {
+   "id": "l-siteinspire-13747-archive-office",
+   "title": "Archive Office",
+   "url": "https://www.siteinspire.com/website/13747-archive-office",
+   "source": "siteinspire",
+   "date": "2026-12-31T14:00:00.000Z"
+  },
+  {
+   "id": "l-siteinspire-13746-piopiko",
+   "title": "Piopiko",
+   "url": "https://www.siteinspire.com/website/13746-piopiko",
+   "source": "siteinspire",
+   "date": "2026-12-31T10:00:00.000Z"
+  },
   {
    "id": "l-abduzeedo-eyebeam-morphing-brand-identity-mother-design",
    "title": "Eyebeam: Morphing Brand Identity by Mother Design",
@@ -69,6 +188,13 @@ window.DT_FEED = {
    "title": "Andreas Portfolio",
    "url": "https://www.awwwards.com/sites/andreas-portfolio",
    "source": "awwwards",
+   "date": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-4mg-the-underground-world",
+   "title": "4mg — The Underground World",
+   "url": "https://thefwa.com/w/4mg-the-underground-world",
+   "source": "fwa",
    "date": "2026-12-31T00:00:00.000Z"
   },
   {
