@@ -1,35 +1,33 @@
 window.DT_FEED = {
- "updated": "2026-12-30T23:33:58.309Z",
+ "updated": "2026-12-31T07:58:06.080Z",
  "status": {
   "minimal": {
-   "ok": false,
-   "at": "2026-12-30T07:55:24.962Z",
-   "error": "ответ 415"
+   "ok": true,
+   "at": "2026-12-31T07:58:06.062Z"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-30T23:33:57.544Z"
+   "at": "2026-12-31T07:58:04.774Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-30T23:33:57.466Z"
+   "at": "2026-12-31T07:58:04.342Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-30T23:33:57.616Z"
+   "at": "2026-12-31T07:58:04.552Z"
   },
   "abduzeedo": {
-   "ok": false,
-   "at": "2026-12-29T20:48:07.006Z",
-   "error": "в ленте нет работ"
+   "ok": true,
+   "at": "2026-12-31T07:58:04.501Z"
   },
   "siteinspire": {
    "ok": true,
-   "at": "2026-12-30T23:33:57.629Z"
+   "at": "2026-12-31T07:58:04.349Z"
   },
   "fwa": {
    "ok": true,
-   "at": "2026-12-30T23:33:57.579Z"
+   "at": "2026-12-31T07:58:04.554Z"
   },
   "lapa": {
    "ok": false,
@@ -38,6 +36,55 @@ window.DT_FEED = {
   }
  },
  "items": [
+  {
+   "id": "l-abduzeedo-eyebeam-morphing-brand-identity-mother-design",
+   "title": "Eyebeam: Morphing Brand Identity by Mother Design",
+   "url": "https://abduzeedo.com/eyebeam-morphing-brand-identity-mother-design/",
+   "source": "abduzeedo",
+   "date": "2026-12-31T04:04:16.000Z"
+  },
+  {
+   "id": "l-minimal-life-magazine",
+   "title": "LIFE Magazine",
+   "url": "https://minimal.gallery/life-magazine/",
+   "source": "minimal",
+   "date": "2026-12-31T03:58:06.000Z"
+  },
+  {
+   "id": "l-minimal-maximale",
+   "title": "Maximale",
+   "url": "https://minimal.gallery/maximale/",
+   "source": "minimal",
+   "date": "2026-12-31T03:57:35.000Z"
+  },
+  {
+   "id": "l-siteinspire-13745-beci-orpin",
+   "title": "Beci Orpin",
+   "url": "https://www.siteinspire.com/website/13745-beci-orpin",
+   "source": "siteinspire",
+   "date": "2026-12-31T02:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-andreas-portfolio",
+   "title": "Andreas Portfolio",
+   "url": "https://www.awwwards.com/sites/andreas-portfolio",
+   "source": "awwwards",
+   "date": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "id": "l-abduzeedo-maison-batard-brand-identity",
+   "title": "Brand Identity: Maison Bâtard by Studio Ongarato",
+   "url": "https://abduzeedo.com/maison-batard-brand-identity/",
+   "source": "abduzeedo",
+   "date": "2026-12-30T23:05:11.000Z"
+  },
+  {
+   "id": "l-abduzeedo-thredy-tactile-oral-care-packaging-design-unfound",
+   "title": "Thredy: Tactile Oral-Care Packaging Design by Unfound",
+   "url": "https://abduzeedo.com/thredy-tactile-oral-care-packaging-design-unfound/",
+   "source": "abduzeedo",
+   "date": "2026-12-30T22:01:10.000Z"
+  },
   {
    "id": "l-behance-collaborate-with-kamianger",
    "title": "Collaborate with Kamianger",
@@ -53,6 +100,13 @@ window.DT_FEED = {
    "date": "2026-12-30T22:00:00.000Z"
   },
   {
+   "id": "l-abduzeedo-typography-superior-types-brutalist-grotesque-heaven",
+   "title": "Typography: Superior Type’s Brutalist Grotesque Heaven",
+   "url": "https://abduzeedo.com/typography-superior-types-brutalist-grotesque-heaven/",
+   "source": "abduzeedo",
+   "date": "2026-12-30T19:02:35.000Z"
+  },
+  {
    "id": "l-siteinspire-13743-saatu",
    "title": "SAATU",
    "url": "https://www.siteinspire.com/website/13743-saatu",
@@ -65,6 +119,13 @@ window.DT_FEED = {
    "url": "https://www.behance.net/gallery/260504589/-WHITE-FOODS-VISUAL-IDENTITY-AND-PACKAGING",
    "source": "behance",
    "date": "2026-12-30T17:33:16.000Z"
+  },
+  {
+   "id": "l-abduzeedo-how-mother-design-reimagined-usdc-brand-identity",
+   "title": "How Mother Design Reimagined the USDC Brand Identity",
+   "url": "https://abduzeedo.com/how-mother-design-reimagined-usdc-brand-identity/",
+   "source": "abduzeedo",
+   "date": "2026-12-30T16:10:27.000Z"
   },
   {
    "id": "l-siteinspire-13742-radian",
@@ -95,11 +156,25 @@ window.DT_FEED = {
    "date": "2026-12-30T09:30:05.000Z"
   },
   {
+   "id": "l-abduzeedo-tempo-kinetic-brand-identity-studio-dumbar",
+   "title": "Tempo: Kinetic Brand Identity by Studio Dumbar",
+   "url": "https://abduzeedo.com/tempo-kinetic-brand-identity-studio-dumbar/",
+   "source": "abduzeedo",
+   "date": "2026-12-30T09:01:21.000Z"
+  },
+  {
    "id": "l-behance-countryside-28-late-december-2-29",
    "title": "Countryside ( Late December 2 )",
    "url": "https://www.behance.net/gallery/260483385/Countryside-%28-Late-December-2-%29",
    "source": "behance",
    "date": "2026-12-30T05:30:06.000Z"
+  },
+  {
+   "id": "l-abduzeedo-gucci-ancora-real-time-luxury-web-design-basicdeptr",
+   "title": "Gucci Ancora: Real-Time Luxury Web Design by BASIC/DEPT®",
+   "url": "https://abduzeedo.com/gucci-ancora-real-time-luxury-web-design-basicdeptr/",
+   "source": "abduzeedo",
+   "date": "2026-12-30T04:04:02.000Z"
   },
   {
    "id": "l-minimal-christopher-gillespie",
@@ -142,6 +217,13 @@ window.DT_FEED = {
    "url": "https://thefwa.com/w/xmath-tree",
    "source": "fwa",
    "date": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "id": "l-abduzeedo-futuredeluxe-x-editorial-design-filthymedia",
+   "title": "FutureDeluxe X: Editorial Design by filthymedia",
+   "url": "https://abduzeedo.com/futuredeluxe-x-editorial-design-filthymedia/",
+   "source": "abduzeedo",
+   "date": "2026-12-29T22:02:24.000Z"
   },
   {
    "id": "l-siteinspire-13739-amy-charlton",
