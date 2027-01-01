@@ -1,33 +1,33 @@
 window.DT_FEED = {
- "updated": "2026-12-31T20:33:35.814Z",
+ "updated": "2027-01-01T08:22:49.834Z",
  "status": {
   "minimal": {
    "ok": true,
-   "at": "2026-12-31T20:33:35.796Z"
+   "at": "2027-01-01T08:22:49.658Z"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2026-12-31T20:33:34.129Z"
+   "at": "2027-01-01T08:22:47.823Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2026-12-31T20:33:34.054Z"
+   "at": "2027-01-01T08:22:47.739Z"
   },
   "behance": {
    "ok": true,
-   "at": "2026-12-31T20:33:34.232Z"
+   "at": "2027-01-01T08:22:48.244Z"
   },
   "abduzeedo": {
    "ok": true,
-   "at": "2026-12-31T20:33:34.157Z"
+   "at": "2027-01-01T08:22:48.200Z"
   },
   "siteinspire": {
    "ok": true,
-   "at": "2026-12-31T20:33:34.025Z"
+   "at": "2027-01-01T08:22:47.810Z"
   },
   "fwa": {
    "ok": true,
-   "at": "2026-12-31T20:33:34.321Z"
+   "at": "2027-01-01T08:22:48.000Z"
   },
   "lapa": {
    "ok": false,
@@ -36,6 +36,62 @@ window.DT_FEED = {
   }
  },
  "items": [
+  {
+   "id": "l-abduzeedo-oura-app-intuitive-health-uiux-design-instrument",
+   "title": "ŌURA App: Intuitive Health UI/UX Design by Instrument",
+   "url": "https://abduzeedo.com/oura-app-intuitive-health-uiux-design-instrument/",
+   "source": "abduzeedo",
+   "date": "2027-01-01T04:02:59.000Z"
+  },
+  {
+   "id": "l-minimal-hubble-studios",
+   "title": "Hubble Studios",
+   "url": "https://minimal.gallery/hubble-studios/",
+   "source": "minimal",
+   "date": "2027-01-01T03:58:33.000Z"
+  },
+  {
+   "id": "l-minimal-nelty",
+   "title": "Nelty",
+   "url": "https://minimal.gallery/nelty/",
+   "source": "minimal",
+   "date": "2027-01-01T03:57:24.000Z"
+  },
+  {
+   "id": "l-behance-contours-of-silence",
+   "title": "Contours of Silence",
+   "url": "https://www.behance.net/gallery/260680313/Contours-of-Silence",
+   "source": "behance",
+   "date": "2027-01-01T00:30:05.000Z"
+  },
+  {
+   "id": "l-awwwards-orchestrated",
+   "title": "Orchestrated",
+   "url": "https://www.awwwards.com/sites/orchestrated",
+   "source": "awwwards",
+   "date": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "id": "l-abduzeedo-brand-identity-norrebro-teater",
+   "title": "Brand Identity: Nørrebro Teater by Bureau Borsche",
+   "url": "https://abduzeedo.com/brand-identity-norrebro-teater/",
+   "source": "abduzeedo",
+   "date": "2026-12-31T23:04:34.000Z"
+  },
+  {
+   "id": "l-abduzeedo-principals-editorial-design-refresh-magazine-ligne",
+   "title": "Principal’s Editorial Design Refresh for Magazine Ligne",
+   "url": "https://abduzeedo.com/principals-editorial-design-refresh-magazine-ligne/",
+   "source": "abduzeedo",
+   "date": "2026-12-31T22:02:28.000Z"
+  },
+  {
+   "id": "l-siteinspire-13749-snelling-studio",
+   "title": "Snelling Studio",
+   "url": "https://www.siteinspire.com/website/13749-snelling-studio",
+   "source": "siteinspire",
+   "date": "2026-12-31T22:00:00.000Z"
+  },
   {
    "id": "l-behance-illustration-collection-no18",
    "title": "Illustration Collection No.18",
@@ -2312,17 +2368,17 @@ window.DT_FEED = {
    "date": "2026-12-03T00:00:00.000Z"
   },
   {
-   "id": "l-awwwards-casa-momo",
-   "title": "Casa Momo",
-   "url": "https://www.awwwards.com/sites/casa-momo",
-   "source": "awwwards",
-   "date": "2026-12-02T00:00:00.000Z"
-  },
-  {
    "id": "l-fwa-unhued",
    "title": "Unhued",
    "url": "https://thefwa.com/w/unhued",
    "source": "fwa",
+   "date": "2026-12-02T00:00:00.000Z"
+  },
+  {
+   "id": "l-awwwards-casa-momo",
+   "title": "Casa Momo",
+   "url": "https://www.awwwards.com/sites/casa-momo",
+   "source": "awwwards",
    "date": "2026-12-02T00:00:00.000Z"
   },
   {
@@ -2499,13 +2555,6 @@ window.DT_FEED = {
    "url": "https://thefwa.com/w/adrien-quechon-2026-website",
    "source": "fwa",
    "date": "2026-11-04T00:00:00.000Z"
-  },
-  {
-   "id": "l-fwa-oh-la-la-ride",
-   "title": "Oh là là Ride",
-   "url": "https://thefwa.com/w/oh-la-la-ride",
-   "source": "fwa",
-   "date": "2026-11-02T00:00:00.000Z"
   }
  ]
 };
