@@ -1,33 +1,33 @@
 window.DT_FEED = {
- "updated": "2027-01-01T08:22:49.834Z",
+ "updated": "2027-01-01T20:52:56.156Z",
  "status": {
   "minimal": {
    "ok": true,
-   "at": "2027-01-01T08:22:49.658Z"
+   "at": "2027-01-01T20:52:56.145Z"
   },
   "onepagelove": {
    "ok": true,
-   "at": "2027-01-01T08:22:47.823Z"
+   "at": "2027-01-01T20:52:54.939Z"
   },
   "awwwards": {
    "ok": true,
-   "at": "2027-01-01T08:22:47.739Z"
+   "at": "2027-01-01T20:52:54.821Z"
   },
   "behance": {
    "ok": true,
-   "at": "2027-01-01T08:22:48.244Z"
+   "at": "2027-01-01T20:52:55.289Z"
   },
   "abduzeedo": {
    "ok": true,
-   "at": "2027-01-01T08:22:48.200Z"
+   "at": "2027-01-01T20:52:55.215Z"
   },
   "siteinspire": {
    "ok": true,
-   "at": "2027-01-01T08:22:47.810Z"
+   "at": "2027-01-01T20:52:54.808Z"
   },
   "fwa": {
    "ok": true,
-   "at": "2027-01-01T08:22:48.000Z"
+   "at": "2027-01-01T20:52:55.037Z"
   },
   "lapa": {
    "ok": false,
@@ -36,6 +36,62 @@ window.DT_FEED = {
   }
  },
  "items": [
+  {
+   "id": "l-abduzeedo-typography-shieldfont-sa-and-playtype",
+   "title": "Typography: ShieldFont by S&A and Playtype",
+   "url": "https://abduzeedo.com/typography-shieldfont-sa-and-playtype/",
+   "source": "abduzeedo",
+   "date": "2027-01-01T19:02:21.000Z"
+  },
+  {
+   "id": "l-siteinspire-13753-shakespeare-gordon-studio",
+   "title": "Shakespeare Gordon Studio",
+   "url": "https://www.siteinspire.com/website/13753-shakespeare-gordon-studio",
+   "source": "siteinspire",
+   "date": "2027-01-01T18:00:00.000Z"
+  },
+  {
+   "id": "l-abduzeedo-pacifica-unveils-menopaginas-editorial-design",
+   "title": "This is Pacifica Unveils Menopáginas Editorial Design",
+   "url": "https://abduzeedo.com/pacifica-unveils-menopaginas-editorial-design/",
+   "source": "abduzeedo",
+   "date": "2027-01-01T16:05:28.000Z"
+  },
+  {
+   "id": "l-abduzeedo-bazdarich-culinary-film-brand-identity-bleed",
+   "title": "Bazdarich: Culinary Film Brand Identity by Bleed",
+   "url": "https://abduzeedo.com/bazdarich-culinary-film-brand-identity-bleed/",
+   "source": "abduzeedo",
+   "date": "2027-01-01T14:01:07.000Z"
+  },
+  {
+   "id": "l-siteinspire-13752-leo-natsume",
+   "title": "Leo Natsume",
+   "url": "https://www.siteinspire.com/website/13752-leo-natsume",
+   "source": "siteinspire",
+   "date": "2027-01-01T14:00:00.000Z"
+  },
+  {
+   "id": "l-onepagelove-supah",
+   "title": "Supah",
+   "url": "https://onepagelove.com/supah",
+   "source": "onepagelove",
+   "date": "2027-01-01T11:36:40.000Z"
+  },
+  {
+   "id": "l-siteinspire-13751-ddd-hotel",
+   "title": "DDD Hotel",
+   "url": "https://www.siteinspire.com/website/13751-ddd-hotel",
+   "source": "siteinspire",
+   "date": "2027-01-01T10:00:00.000Z"
+  },
+  {
+   "id": "l-abduzeedo-graphic-design-valeria-duques-embroidered-photographs",
+   "title": "Graphic Design: Valeria Duque’s Embroidered Photographs",
+   "url": "https://abduzeedo.com/graphic-design-valeria-duques-embroidered-photographs/",
+   "source": "abduzeedo",
+   "date": "2027-01-01T09:01:16.000Z"
+  },
   {
    "id": "l-abduzeedo-oura-app-intuitive-health-uiux-design-instrument",
    "title": "ŌURA App: Intuitive Health UI/UX Design by Instrument",
@@ -69,6 +125,13 @@ window.DT_FEED = {
    "title": "Orchestrated",
    "url": "https://www.awwwards.com/sites/orchestrated",
    "source": "awwwards",
+   "date": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "id": "l-fwa-la-nieve",
+   "title": "La Nieve",
+   "url": "https://thefwa.com/w/la-nieve",
+   "source": "fwa",
    "date": "2027-01-01T00:00:00.000Z"
   },
   {
